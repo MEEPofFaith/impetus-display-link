@@ -9,7 +9,7 @@ import io.github.fabricators_of_create.porting_lib.util.EnvExecutor;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 
-public class ExampleMod implements ModInitializer {
+public class ImpetusDisplay implements ModInitializer {
 	public static final String ID = "modid";
 	public static final String NAME = "Example Mod";
 	public static final Logger LOGGER = LoggerFactory.getLogger(NAME);
