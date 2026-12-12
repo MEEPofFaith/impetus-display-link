@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "modid",
+  "id": "impetus-display",
   "version": "${version}",
-  "name": "Example Mod",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "name": "Impetus Display",
+  "description": "Makes display links able to read impeti.",
   "authors": [
-    "Me!"
+    "MEEPofFaith"
   ],
   "contact": {
     "sources": "https://github.com/Fabricators-of-Create/create-fabric-addon-template"
   },
   "license": "CC0",
-  "icon": "assets/modid/icon.png",
+  "icon": "assets/impetus-display/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.example.modid.ExampleMod"
+      "com.meepoffaith.impetusdisplay.ExampleMod"
     ]
   },
   "mixins": [
@@ -24,7 +24,8 @@
   "depends": {
     "fabricloader": ">=${fabric_loader_version}",
     "fabric-api": ">=${fabric_api_version}",
-    "create": "${create_version}",
-    "minecraft": "${minecraft_version}"
+    "create": "${create_range}",
+    "minecraft": "${minecraft_version}",
+    "hexcasting": ">=${hexcasting_version}"
   }
 }

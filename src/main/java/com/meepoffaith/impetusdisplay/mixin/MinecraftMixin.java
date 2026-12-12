@@ -1,6 +1,6 @@
-package com.example.modid.mixin;
+package com.meepoffaith.impetusdisplay.mixin;
 
-import com.example.modid.ExampleMod;
+import com.meepoffaith.impetusdisplay.ExampleMod;
 
 import net.minecraft.client.Minecraft;
 
