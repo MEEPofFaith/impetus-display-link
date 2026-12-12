@@ -1,0 +1,12 @@
+{
+  "name": "pages.impetus-display.display.title",
+  "category": "hexcasting:interop",
+  "icon": "create:display_link",
+  "advancement": "hexcasting:root",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "pages.impetus-display.display.info"
+    }
+  ]
+}

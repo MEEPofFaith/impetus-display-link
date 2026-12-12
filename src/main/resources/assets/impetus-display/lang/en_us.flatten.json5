@@ -21,5 +21,11 @@
                 iota: "%1$s: %2$s"
             }
         }
+    },
+    "pages.impetus-display": {
+        display: {
+            title: "Display Link Sources",
+            info: "Some blocks can now by display links."
+        }
     }
 }

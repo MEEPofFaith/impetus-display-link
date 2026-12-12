@@ -16,6 +16,9 @@
   "entrypoints": {
     "main": [
       "com.meepoffaith.impetusdisplay.ImpetusDisplay"
+    ],
+    "client": [
+      "com.meepoffaith.impetusdisplay.ImpetusDisplayClient"
     ]
   },
   "mixins": [
