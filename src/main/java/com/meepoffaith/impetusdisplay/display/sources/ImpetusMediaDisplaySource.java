@@ -50,7 +50,7 @@ public class ImpetusMediaDisplaySource extends SingleLineDisplaySource{
 	@Environment(EnvType.CLIENT)
 	public void initConfigurationWidgets(DisplayLinkContext context, ModularGuiLineBuilder builder, boolean isFirstLine) {
 		super.initConfigurationWidgets(context, builder, isFirstLine);
-		if (!isFirstLine) {
+		if(!isFirstLine){
 			builder.addSelectionScrollInput(0, 75,
 					(si, l) -> si.forOptions(ImpetusDisplayLang.translatedOptions("display_source.impetus_media", "dust", "shards", "charged", "quenched", "quenched_block", "media"))
 							.titled(ImpetusDisplayLang.translate("display_source.impetus_media.display").component()),
