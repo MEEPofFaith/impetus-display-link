@@ -1,17 +1,13 @@
 package com.meepoffaith.impetusdisplay.display.sources;
 
-import at.petrak.hexcasting.api.casting.circles.BlockEntityAbstractImpetus;
-
-import at.petrak.hexcasting.api.misc.MediaConstants;
-
 import com.meepoffaith.impetusdisplay.util.ImpetusDisplayLang;
 import com.simibubi.create.content.redstone.displayLink.DisplayLinkContext;
 import com.simibubi.create.content.redstone.displayLink.source.SingleLineDisplaySource;
 import com.simibubi.create.content.redstone.displayLink.target.DisplayTargetStats;
-
 import com.simibubi.create.foundation.gui.ModularGuiLineBuilder;
-import com.simibubi.create.foundation.utility.CreateLang;
 
+import at.petrak.hexcasting.api.casting.circles.BlockEntityAbstractImpetus;
+import at.petrak.hexcasting.api.misc.MediaConstants;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.network.chat.Component;

@@ -10,7 +10,8 @@
                 quenched: "Quenched Shards",
                 quenched_block: "Quenched Blocks",
                 media: "Media"
-            }
+            },
+            impetus_message: "Message"
         }
     }
 }
