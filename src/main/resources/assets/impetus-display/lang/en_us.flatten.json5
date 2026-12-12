@@ -24,8 +24,9 @@
     },
     "pages.impetus-display": {
         display: {
-            title: "Display Link Sources",
-            info: "Some blocks can now by display links."
+            title: "Display Links",
+            info: "Some blocks can now be read by display links.",
+            impeti: "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap\\/$(l:patterns/basic#hexcasting:print)$(action)Reveal/$)$(li)Current Stack"
         }
     }
 }

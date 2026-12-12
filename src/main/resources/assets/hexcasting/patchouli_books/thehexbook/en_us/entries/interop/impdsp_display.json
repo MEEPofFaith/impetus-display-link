@@ -7,6 +7,11 @@
     {
       "type": "patchouli:text",
       "text": "pages.impetus-display.display.info"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tag:hexcasting:impeti",
+      "text": "pages.impetus-display.display.impeti"
     }
   ]
 }
