@@ -10,6 +10,7 @@
     },
     {
       "type": "patchouli:spotlight",
+      "title": "hexcasting.entry.impetus",
       "item": "tag:hexcasting:impeti",
       "text": "pages.impetus-display.display.impeti"
     }
