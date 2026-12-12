@@ -32,6 +32,8 @@ public class ImpetusDisplay implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		AllImpetiDisplaySources.register();
+
+		REGISTRATE.register();
 	}
 
 	public static ResourceLocation id(String path) {
