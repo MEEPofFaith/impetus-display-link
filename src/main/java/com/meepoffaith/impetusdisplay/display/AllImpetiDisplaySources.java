@@ -1,0 +1,23 @@
+package com.meepoffaith.impetusdisplay.display;
+
+import java.util.function.Supplier;
+
+import com.meepoffaith.impetusdisplay.ImpetusDisplay;
+import com.meepoffaith.impetusdisplay.display.sources.ImpetusMediaDisplaySource;
+import com.simibubi.create.api.behaviour.display.DisplaySource;
+import com.simibubi.create.foundation.data.CreateRegistrate;
+import com.tterrag.registrate.util.entry.RegistryEntry;
+
+// https://github.com/Fabricators-of-Create/Create/blob/mc1.20.1/fabric/dev/src/main/java/com/simibubi/create/AllDisplaySources.java
+public class AllImpetiDisplaySources{
+	private static final CreateRegistrate REGISTRATE = ImpetusDisplay.registrate();
+
+	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = simple("impetus_media", ImpetusMediaDisplaySource::new);
+
+	private static <T extends DisplaySource> RegistryEntry<T> simple(String name, Supplier<T> supplier) {
+		return REGISTRATE.displaySource(name, supplier).register();
+	}
+
+	public static void register() {
+	}
+}
