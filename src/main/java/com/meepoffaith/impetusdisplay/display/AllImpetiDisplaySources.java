@@ -23,8 +23,6 @@ public class AllImpetiDisplaySources{
 					DisplaySource.BY_BLOCK.add(impetus, source);
 				}
 				// TODO: Include seer and librarian
-
-				ImpetusDisplay.LOGGER.info("Hello?");
 			})
 			.register();
 
