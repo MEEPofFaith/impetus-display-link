@@ -2,7 +2,7 @@
     "impetus-display": {
         display_source: {
             impetus_media: {
-                "": "Amount of Media",
+                "": "Stored Media",
                 display: "Display Unit",
                 dust: "Dust",
                 shards: "Shards",

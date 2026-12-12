@@ -47,8 +47,7 @@ public class ImpetusStackDisplaySource extends DisplaySource{
 	@Override
 	@Environment(EnvType.CLIENT)
 	public void initConfigurationWidgets(DisplayLinkContext context, ModularGuiLineBuilder builder, boolean isFirstLine){
-		super.initConfigurationWidgets(context, builder, isFirstLine);
-		if(!isFirstLine){
+		if(isFirstLine){
 			builder.addSelectionScrollInput(0, 75,
 					(si, l) -> si.forOptions(ImpetusDisplayLang.translatedOptions("display_source.impetus_stack", "standard", "reversed", "none"))
 							.titled(ImpetusDisplayLang.translate("display_source.impetus_stack.display").component()),

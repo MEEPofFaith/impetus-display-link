@@ -17,9 +17,10 @@ import at.petrak.hexcasting.api.mod.HexTags.Blocks;
 public class AllImpetiDisplaySources{
 	private static final CreateRegistrate REGISTRATE = ImpetusDisplay.registrate();
 
-	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = impeti("impetus_media", ImpetusMediaDisplaySource::new);
-	public static final RegistryEntry<ImpetusMsgDisplaySource> IMPETUS_MESSAGE = impeti("impetus_message", ImpetusMsgDisplaySource::new);
+	// Information type selection is in the oppose order of declaration
 	public static final RegistryEntry<ImpetusStackDisplaySource> IMPETUS_STACK = impeti("impetus_stack", ImpetusStackDisplaySource::new);
+	public static final RegistryEntry<ImpetusMsgDisplaySource> IMPETUS_MESSAGE = impeti("impetus_message", ImpetusMsgDisplaySource::new);
+	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = impeti("impetus_media", ImpetusMediaDisplaySource::new);
 
 	private static <T extends DisplaySource> RegistryEntry<T> impeti(String name, Supplier<T> supplier) {
 		return REGISTRATE.displaySource(name, supplier)
