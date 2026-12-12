@@ -14,9 +14,9 @@
             impetus_message: "Message",
             impetus_stack: {
                 "": "Stack",
-                display: "Iota Index",
-                standard: "0 at Bottom",
-                reversed: "0 at Top",
+                display: "Index Display",
+                standard: "Forwards",
+                reversed: "Reversed",
                 none: "No Index",
                 iota: "%1$s: %2$s"
             }
