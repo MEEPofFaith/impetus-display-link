@@ -1,0 +1,16 @@
+{
+    "impetus-display": {
+        display_source: {
+            impetus_media: {
+                "": "Amount of Media",
+                display: "Display Unit",
+                dust: "Dust",
+                shards: "Shards",
+                charged: "Charged",
+                quenched: "Quenched Shards",
+                quenched_block: "Quenched Blocks",
+                media: "Media"
+            }
+        }
+    }
+}

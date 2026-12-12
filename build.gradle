@@ -1,6 +1,12 @@
 plugins {
 	id "fabric-loom" version "1.8.+"
 	id "maven-publish"
+	id("at.petra-k.pkpcpbp.PKJson5Plugin") version "0.2.0-pre-95"
+}
+
+pkJson5 {
+	autoProcessJson5 = true
+	autoProcessJson5Flattening = true
 }
 
 base.archivesName = archives_base_name
