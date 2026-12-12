@@ -11,7 +11,11 @@
                 quenched_block: "Quenched Blocks",
                 media: "Media"
             },
-            impetus_message: "Message"
+            impetus_message: "Message",
+            impetus_stack: {
+                "": "Stack",
+                iota: "%1$s: %2$s"
+            }
         }
     }
 }

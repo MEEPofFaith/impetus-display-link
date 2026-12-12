@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import com.meepoffaith.impetusdisplay.ImpetusDisplay;
 import com.meepoffaith.impetusdisplay.display.sources.ImpetusMediaDisplaySource;
 import com.meepoffaith.impetusdisplay.display.sources.ImpetusMsgDisplaySource;
+import com.meepoffaith.impetusdisplay.display.sources.ImpetusStackDisplaySource;
 import com.simibubi.create.api.behaviour.display.DisplaySource;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.RegistryEntry;
@@ -18,6 +19,7 @@ public class AllImpetiDisplaySources{
 
 	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = impeti("impetus_media", ImpetusMediaDisplaySource::new);
 	public static final RegistryEntry<ImpetusMsgDisplaySource> IMPETUS_MESSAGE = impeti("impetus_message", ImpetusMsgDisplaySource::new);
+	public static final RegistryEntry<ImpetusStackDisplaySource> IMPETUS_STACK = impeti("impetus_stack", ImpetusStackDisplaySource::new);
 
 	private static <T extends DisplaySource> RegistryEntry<T> impeti(String name, Supplier<T> supplier) {
 		return REGISTRATE.displaySource(name, supplier)
