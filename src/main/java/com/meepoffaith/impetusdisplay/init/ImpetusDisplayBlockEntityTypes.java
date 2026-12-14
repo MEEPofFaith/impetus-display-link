@@ -1,5 +1,6 @@
-package com.meepoffaith.impetusdisplay;
+package com.meepoffaith.impetusdisplay.init;
 
+import com.meepoffaith.impetusdisplay.ImpetusDisplay;
 import com.meepoffaith.impetusdisplay.blocks.BlockEntityDisplayRelay;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;

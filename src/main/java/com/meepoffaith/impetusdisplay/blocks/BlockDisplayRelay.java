@@ -1,13 +1,11 @@
 package com.meepoffaith.impetusdisplay.blocks;
 
-import at.petrak.hexcasting.api.pigment.FrozenPigment;
-import at.petrak.hexcasting.common.blocks.entity.BlockEntityConjured;
 import net.minecraft.world.level.LevelAccessor;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import com.meepoffaith.impetusdisplay.ImpetusDisplayBlockEntityTypes;
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
 
 import at.petrak.hexcasting.common.blocks.BlockConjured;
 import net.minecraft.core.BlockPos;

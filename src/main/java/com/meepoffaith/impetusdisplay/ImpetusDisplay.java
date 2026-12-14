@@ -1,5 +1,10 @@
 package com.meepoffaith.impetusdisplay;
 
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks;
+
+import com.meepoffaith.impetusdisplay.init.Patterns;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -35,6 +40,8 @@ public class ImpetusDisplay implements ModInitializer {
 		AllImpetiDisplaySources.register();
 
 		REGISTRATE.register();
+
+		Patterns.INSTANCE.init();
 	}
 
 	public static ResourceLocation id(String path) {
