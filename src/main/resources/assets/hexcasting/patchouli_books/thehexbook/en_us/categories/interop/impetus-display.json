@@ -1,0 +1,6 @@
+{
+  "name": "impetus-display.category.display",
+  "icon": "create:display_link",
+  "parent": "hexcasting:interop",
+  "description": "impetus-display.category.display.description"
+}

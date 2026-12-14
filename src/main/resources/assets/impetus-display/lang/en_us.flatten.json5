@@ -20,13 +20,27 @@
                 none: "No Index",
                 iota: "%1$s: %2$s"
             }
+        },
+        category: {
+            display: {
+                "": "HexDisplay",
+                "description": "Hex can now interact with Display Links."
+            }
+        },
+        pages: {
+            impeti: {
+                "title": "Impeti",
+                "": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack"
+            }
+            relay: {
+                "title": "Display Relays",
+                "": "Conjure an ethereal, but solid, block that sparkles with my pigment at the first position. Display links placed on this block will read from block at the second position. Costs about one Amethyst Shard."
+            }
         }
     },
-    "pages.impetus-display": {
-        display: {
-            title: "Display Links",
-            info: "Some blocks can now be read by display links.",
-            impeti: "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack"
+    hexcasting: {
+        "action.impetus-display:": {
+            conjure_relay: "Conjure Display Relay"
         }
     }
 }

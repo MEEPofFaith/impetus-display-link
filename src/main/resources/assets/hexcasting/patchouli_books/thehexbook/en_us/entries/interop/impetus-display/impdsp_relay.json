@@ -1,0 +1,17 @@
+{
+  "name": "impetus-display.pages.relay.title",
+  "category": "hexcasting:interop/impetus-display",
+  "icon": "create:display_link",
+  "advancement": "hexcasting:root",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "impetus-display:conjure_relay",
+      "anchor": "impetus-display:conjure_relay",
+      "input": "vec, vec",
+      "output": "",
+      "text": "impetus-display.pages.relay"
+    }
+  ]
+}

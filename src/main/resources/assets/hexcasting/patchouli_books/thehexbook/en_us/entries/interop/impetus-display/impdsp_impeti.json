@@ -1,0 +1,15 @@
+{
+  "name": "impetus-display.pages.impeti.title",
+  "category": "hexcasting:interop/impetus-display",
+  "icon": "hexcasting:impetus/rightclick",
+  "advancement": "hexcasting:root",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "hexcasting.entry.impetus",
+      "item": "tag:hexcasting:impeti",
+      "text": "impetus-display.pages.impeti"
+    }
+  ]
+}

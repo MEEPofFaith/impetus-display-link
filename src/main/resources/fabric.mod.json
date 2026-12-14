@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "impetus-display",
   "version": "${version}",
-  "name": "Impetus Display",
+  "name": "HexDisplay",
   "description": "Makes display links able to read impeti.",
   "authors": [
     "MEEPofFaith"
