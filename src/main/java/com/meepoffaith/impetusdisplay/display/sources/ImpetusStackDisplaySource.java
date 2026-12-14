@@ -7,11 +7,9 @@ import com.meepoffaith.impetusdisplay.util.ImpetusDisplayLang;
 import com.simibubi.create.api.behaviour.display.DisplaySource;
 import com.simibubi.create.content.redstone.displayLink.DisplayLinkContext;
 import com.simibubi.create.content.redstone.displayLink.target.DisplayTargetStats;
-
-import at.petrak.hexcasting.api.casting.circles.BlockEntityAbstractImpetus;
-
 import com.simibubi.create.foundation.gui.ModularGuiLineBuilder;
 
+import at.petrak.hexcasting.api.casting.circles.BlockEntityAbstractImpetus;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.network.chat.Component;

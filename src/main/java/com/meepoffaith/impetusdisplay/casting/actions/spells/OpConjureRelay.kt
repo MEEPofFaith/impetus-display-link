@@ -9,8 +9,8 @@ import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.mishaps.MishapBadBlock
 import at.petrak.hexcasting.api.misc.MediaConstants
 import at.petrak.hexcasting.xplat.IXplatAbstractions
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks
 import com.meepoffaith.impetusdisplay.blocks.BlockDisplayRelay
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.server.level.ServerPlayer

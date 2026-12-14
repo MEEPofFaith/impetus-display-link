@@ -1,16 +1,12 @@
 package com.meepoffaith.impetusdisplay;
 
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks;
-
-import com.meepoffaith.impetusdisplay.init.Patterns;
-
-import net.minecraft.data.DataGenerator;
-
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import com.meepoffaith.impetusdisplay.display.AllImpetiDisplaySources;
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
+import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks;
+import com.meepoffaith.impetusdisplay.init.Patterns;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.simibubi.create.foundation.item.ItemDescription;
 import com.simibubi.create.foundation.item.KineticStats;
