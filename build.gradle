@@ -1,6 +1,7 @@
 plugins {
-	id "fabric-loom" version "1.8.+"
+	id "fabric-loom"
 	id "maven-publish"
+	id("org.jetbrains.kotlin.jvm") version "2.3.20"
 	id("at.petra-k.pkpcpbp.PKJson5Plugin") version "0.2.0-pre-95"
 }
 
@@ -54,10 +55,7 @@ configurations.configureEach {
 dependencies {
 	// Setup
 	minecraft("com.mojang:minecraft:$minecraft_version")
-	mappings(loom.layered {
-		it.officialMojangMappings { nameSyntheticMembers = false }
-		it.parchment("org.parchmentmc.data:parchment-$minecraft_version:$parchment_version@zip")
-	})
+	mappings(loom.officialMojangMappings())
 	modImplementation("net.fabricmc:fabric-loader:$fabric_loader_version")
 
 	// dependencies
@@ -95,7 +93,8 @@ dependencies {
 		case "disabled": break
 		default: println("Unknown recipe viewer specified: $recipe_viewer. Must be JEI, REI, EMI, or disabled.")
 	}
-	// if you would like to add integration with them, uncomment them here.
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
+    // if you would like to add integration with them, uncomment them here.
 //    modCompileOnly("mezz.jei:jei-$minecraft_version-fabric:$jei_fabric_version")
 //    modCompileOnly("mezz.jei:jei-$minecraft_version-common:$jei_fabric_version")
 //    modCompileOnly("me.shedaniel:RoughlyEnoughItems-api-fabric:$rei_version")
@@ -121,11 +120,20 @@ processResources {
 	}
 }
 
+kotlin {
+	jvmToolchain(17)
+}
+
 java {
 	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_17
+	targetCompatibility = JavaVersion.VERSION_17
 }
 
 jar {
+	inputs.property("projectName", project.name)
+
 	from("LICENSE") {
 		rename { "${it}_${project.archivesBaseName}" }
 	}
