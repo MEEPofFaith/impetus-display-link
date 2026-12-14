@@ -102,6 +102,22 @@ dependencies {
 //    modCompileOnly("dev.emi:emi:$emi_version")
 }
 
+loom {
+	runs {
+		create("datagen") { // https://github.com/Layers-of-Railways/Railway/blob/1.20/dev/fabric/build.gradle.kts#L26
+			client()
+
+			name = "Minecraft Data"
+			vmArg("-Dfabric-api.datagen")
+			vmArg("-Dfabric-api.datagen.output-dir=${file("src/generated/resources")}")
+			vmArg("-Dfabric-api.datagen.modid=impetus-display")
+			vmArg("-Dporting_lib.datagen.existing_resources=${file("src/main/resources")}")
+
+			environmentVariable("DATAGEN", "TRUE")
+		}
+	}
+}
+
 processResources {
 	// require dependencies to be the version compiled against or newer
 	Map<String, Object> properties = [

@@ -5,6 +5,8 @@ import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks;
 
 import com.meepoffaith.impetusdisplay.init.Patterns;
 
+import net.minecraft.data.DataGenerator;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
