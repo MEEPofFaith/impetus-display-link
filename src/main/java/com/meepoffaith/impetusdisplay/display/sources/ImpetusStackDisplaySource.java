@@ -35,7 +35,7 @@ public class ImpetusStackDisplaySource extends DisplaySource{
 			}else{
 				out.add(ImpetusDisplayLang.translate(
 						"display_source.impetus_stack.iota",
-						indexType == 1 ? i : rows - 1 - i, iota
+						indexType == 0 ? stack.size() - 1 - i : i, iota
 				).component());
 			}
 		}
