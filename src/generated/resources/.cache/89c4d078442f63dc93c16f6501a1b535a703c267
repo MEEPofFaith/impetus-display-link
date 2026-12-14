@@ -1,6 +1,6 @@
-// 1.20.1	2026-12-14T02:28:18.6744888	HexDisplay/Registrate Provider for impetus-display [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
+// 1.20.1	2026-12-14T02:48:52.0922721	HexDisplay/Registrate Provider for impetus-display [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
 038f5eb05e4dc279f656f6fb1ffba8e1c227fe6c assets\impetus-display\models\block\display_relay.json
 f8f52d706d0f7498802cb88b3a9d8c5e993234ec data\hexcasting\tags\blocks\cheap_to_break_block.json
-28b616b4d77a4a46dc28ca86075d44d24d149a72 assets\impetus-display\lang\en_ud.json
-6d8141ba564adc001efbea4ae84a80087189966c assets\impetus-display\lang\en_us.json
+d51e972614fd4aef8bbd7720dc8848daf99047b3 assets\impetus-display\lang\en_ud.json
+59c9edc54ce662770e35b557de55cc810b865d78 assets\impetus-display\lang\en_us.json
 42bb09f5ca5e68acbb23d0d9dae37fd76844d5b1 assets\impetus-display\blockstates\display_relay.json

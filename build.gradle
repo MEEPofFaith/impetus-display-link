@@ -102,6 +102,13 @@ dependencies {
 //    modCompileOnly("dev.emi:emi:$emi_version")
 }
 
+sourceSets.main {
+	resources {
+		srcDir("src/generated/resources")
+		exclude(".cache/")
+	}
+}
+
 loom {
 	runs {
 		create("datagen") { // https://github.com/Layers-of-Railways/Railway/blob/1.20/dev/fabric/build.gradle.kts#L26

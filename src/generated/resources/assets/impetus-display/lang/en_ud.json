@@ -1,3 +1,25 @@
 {
-  "block.impetus-display.display_relay": "ʎɐןǝᴚ ʎɐןdsıᗡ"
+  "block.impetus-display.display_relay": "ʎɐןǝᴚ ʎɐןdsıᗡ",
+  "hexcasting.action.impetus-display:conjure_relay": "ʎɐןǝᴚ ʎɐןdsıᗡ ǝɹnظuoƆ",
+  "impetus-display.category.display": "ʎɐןdsıᗡxǝH",
+  "impetus-display.category.display.description": "˙sʞuıꞀ ʎɐןdsıᗡ ɥʇıʍ ʇɔɐɹǝʇuı ʍou uɐɔ xǝH",
+  "impetus-display.display_source.impetus_media": "ɐıpǝW pǝɹoʇS",
+  "impetus-display.display_source.impetus_media.charged": "pǝbɹɐɥƆ",
+  "impetus-display.display_source.impetus_media.display": "ʇıu∩ ʎɐןdsıᗡ",
+  "impetus-display.display_source.impetus_media.dust": "ʇsnᗡ",
+  "impetus-display.display_source.impetus_media.media": "ɐıpǝW",
+  "impetus-display.display_source.impetus_media.quenched": "spɹɐɥS pǝɥɔuǝnὉ",
+  "impetus-display.display_source.impetus_media.quenched_block": "sʞɔoןᗺ pǝɥɔuǝnὉ",
+  "impetus-display.display_source.impetus_media.shards": "spɹɐɥS",
+  "impetus-display.display_source.impetus_message": "ǝbɐssǝW",
+  "impetus-display.display_source.impetus_stack": "ʞɔɐʇS",
+  "impetus-display.display_source.impetus_stack.display": "ʎɐןdsıᗡ xǝpuI",
+  "impetus-display.display_source.impetus_stack.iota": "%2$s :%1$s",
+  "impetus-display.display_source.impetus_stack.none": "xǝpuI oN",
+  "impetus-display.display_source.impetus_stack.reversed": "pǝsɹǝʌǝᴚ",
+  "impetus-display.display_source.impetus_stack.standard": "spɹɐʍɹoℲ",
+  "impetus-display.pages.impeti": "ʞɔɐʇS ʇuǝɹɹnƆ)ıן($)$/ןɐǝʌǝᴚ)uoıʇɔɐ($)ʇuıɹd:buıʇsɐɔxǝɥ#sɔısɐq/suɹǝʇʇɐd:ן($ / dɐɥsıW( ǝbɐssǝW ʎɐןdsıᗡ)ıן($ɐıpǝW pǝɹoʇS)ıן($,snʇǝdɯı uɐ pɐǝɹ ʍou uɐɔ sʞuıן ʎɐןdsıᗡ",
+  "impetus-display.pages.impeti.title": "ıʇǝdɯI",
+  "impetus-display.pages.relay": "˙pɹɐɥS ʇsʎɥʇǝɯⱯ ǝuo ʇnoqɐ sʇsoƆ ˙uoıʇısod puoɔǝs ǝɥʇ ʇɐ ʞɔoןq ɯoɹɟ pɐǝɹ ןןıʍ ʞɔoןq sıɥʇ uo pǝɔɐןd sʞuıן ʎɐןdsıᗡ ˙uoıʇısod ʇsɹıɟ ǝɥʇ ʇɐ ʇuǝɯbıd ʎɯ ɥʇıʍ sǝןʞɹɐds ʇɐɥʇ ʞɔoןq 'pıןos ʇnq 'ןɐǝɹǝɥʇǝ uɐ ǝɹnظuoƆ",
+  "impetus-display.pages.relay.title": "sʎɐןǝᴚ ʎɐןdsıᗡ"
 }
