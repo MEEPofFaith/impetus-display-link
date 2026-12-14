@@ -10,6 +10,7 @@ public class ImpetusDisplayBlockEntityTypes{
 
 	public static final BlockEntityEntry<BlockEntityDisplayRelay> DISPLAY_RELAY = REGISTRATE
 			.blockEntity("display_relay", BlockEntityDisplayRelay::new)
+			.validBlocks(ImpetusDisplayBlocks.DISPLAY_RELAY)
 			.register();
 
 	public static void register(){}

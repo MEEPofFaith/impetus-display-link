@@ -36,8 +36,8 @@ public class ImpetusDisplay implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ImpetusDisplayBlockEntityTypes.register();
 		ImpetusDisplayBlocks.register();
+		ImpetusDisplayBlockEntityTypes.register();
 
 		AllImpetiDisplaySources.register();
 
