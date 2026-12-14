@@ -1,18 +1,18 @@
 package com.meepoffaith.impetusdisplay.blocks;
 
-import net.minecraft.world.level.LevelAccessor;
-
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
 
-import at.petrak.hexcasting.common.blocks.BlockConjured;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class BlockDisplayRelay extends BlockConjured{
+public class BlockDisplayRelay extends Block implements EntityBlock{
 	public BlockDisplayRelay(Properties properties){
 		super(properties);
 	}
