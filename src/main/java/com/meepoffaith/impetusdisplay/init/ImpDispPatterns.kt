@@ -10,7 +10,7 @@ import com.meepoffaith.impetusdisplay.ImpetusDisplay
 import com.meepoffaith.impetusdisplay.casting.actions.spells.OpConjureRelay
 import net.minecraft.core.Registry
 
-object Patterns {
+object ImpDispPatterns {
     fun init(){
         register("conjure_relay", "qqadwewdwe", HexDir.NORTH_EAST, OpConjureRelay)
     }

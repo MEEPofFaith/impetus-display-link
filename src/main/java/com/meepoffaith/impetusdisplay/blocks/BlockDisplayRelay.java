@@ -3,7 +3,7 @@ package com.meepoffaith.impetusdisplay.blocks;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
+import com.meepoffaith.impetusdisplay.init.ImpDispBlockEntityTypes;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LevelAccessor;
@@ -20,7 +20,7 @@ public class BlockDisplayRelay extends Block implements EntityBlock{
 	@Nullable
 	@Override
 	public BlockEntity newBlockEntity(@NotNull BlockPos pos, @NotNull BlockState state){
-		return new BlockEntityDisplayRelay(ImpetusDisplayBlockEntityTypes.DISPLAY_RELAY.get(), pos, state);
+		return new BlockEntityDisplayRelay(ImpDispBlockEntityTypes.DISPLAY_RELAY.get(), pos, state);
 	}
 
 	public static void setTargetBlock(LevelAccessor pLevel, BlockPos pPos, BlockPos targetBlock) {

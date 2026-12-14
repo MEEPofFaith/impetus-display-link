@@ -11,7 +11,7 @@ import at.petrak.hexcasting.api.mod.HexTags.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 
-public class ImpetusDisplayBlocks{
+public class ImpDispBlocks{
 	private static final CreateRegistrate REGISTRATE = ImpetusDisplay.registrate();
 
 	private static boolean never(Object... args) {
@@ -23,9 +23,9 @@ public class ImpetusDisplayBlocks{
 				.mapColor(MapColor.COLOR_MAGENTA)
 				.sound(SoundType.AMETHYST)
 				.noLootTable()
-				.isValidSpawn(ImpetusDisplayBlocks::never)
+				.isValidSpawn(ImpDispBlocks::never)
 				.instabreak()
-				.isSuffocating(ImpetusDisplayBlocks::never)
+				.isSuffocating(ImpDispBlocks::never)
 			)
 			.blockstate(simpleCubeAll("display_relay"))
 			.tag(Blocks.CHEAP_TO_BREAK_BLOCK)

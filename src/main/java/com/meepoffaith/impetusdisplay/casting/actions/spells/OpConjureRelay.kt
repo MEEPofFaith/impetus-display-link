@@ -10,7 +10,7 @@ import at.petrak.hexcasting.api.casting.mishaps.MishapBadBlock
 import at.petrak.hexcasting.api.misc.MediaConstants
 import at.petrak.hexcasting.xplat.IXplatAbstractions
 import com.meepoffaith.impetusdisplay.blocks.BlockDisplayRelay
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks
+import com.meepoffaith.impetusdisplay.init.ImpDispBlocks
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.server.level.ServerPlayer
@@ -49,7 +49,7 @@ object OpConjureRelay : SpellAction {
 
             val worldState = env.world.getBlockState(pos)
             if (worldState.canBeReplaced(placeContext)) {
-                val block = ImpetusDisplayBlocks.DISPLAY_RELAY.get()
+                val block = ImpDispBlocks.DISPLAY_RELAY.get()
 
                 if (!IXplatAbstractions.INSTANCE.isPlacingAllowed(env.world, pos, ItemStack(block), env.castingEntity as? ServerPlayer))
                     return

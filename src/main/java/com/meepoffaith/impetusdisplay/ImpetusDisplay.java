@@ -4,9 +4,9 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import com.meepoffaith.impetusdisplay.display.AllImpetiDisplaySources;
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlockEntityTypes;
-import com.meepoffaith.impetusdisplay.init.ImpetusDisplayBlocks;
-import com.meepoffaith.impetusdisplay.init.Patterns;
+import com.meepoffaith.impetusdisplay.init.ImpDispBlockEntityTypes;
+import com.meepoffaith.impetusdisplay.init.ImpDispBlocks;
+import com.meepoffaith.impetusdisplay.init.ImpDispPatterns;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.simibubi.create.foundation.item.ItemDescription;
 import com.simibubi.create.foundation.item.KineticStats;
@@ -32,14 +32,14 @@ public class ImpetusDisplay implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ImpetusDisplayBlocks.register();
-		ImpetusDisplayBlockEntityTypes.register();
+		ImpDispBlocks.register();
+		ImpDispBlockEntityTypes.register();
 
 		AllImpetiDisplaySources.register();
 
 		REGISTRATE.register();
 
-		Patterns.INSTANCE.init();
+		ImpDispPatterns.INSTANCE.init();
 	}
 
 	public static ResourceLocation id(String path) {
