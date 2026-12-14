@@ -4,6 +4,7 @@
   "package": "com.meepoffaith.impetusdisplay.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
+    "MixinDisplayLinkBlockEntity"
   ],
   "client": [
   ],

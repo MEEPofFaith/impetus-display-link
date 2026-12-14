@@ -25,6 +25,10 @@ public class BlockEntityDisplayRelay extends HexBlockEntity{
 		targetBlock = BlockPos.of(tag.getLong(TAG_TARGET));
 	}
 
+	public BlockPos getTargetBlock(){
+		return targetBlock;
+	}
+
 	public void setTargetBlock(BlockPos targetBlock){
 		this.targetBlock = targetBlock;
 		this.sync();
