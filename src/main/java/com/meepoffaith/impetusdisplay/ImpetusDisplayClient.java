@@ -2,6 +2,7 @@ package com.meepoffaith.impetusdisplay;
 
 import at.petrak.hexcasting.interop.HexInterop;
 
+import com.meepoffaith.impetusdisplay.init.ImpDispPartialModels;
 import com.meepoffaith.impetusdisplay.init.ImpDispScryingLensOverlays;
 
 import com.meepoffaith.impetusdisplay.interop.ImpDispTrinketsApiInterop;
@@ -15,6 +16,7 @@ public class ImpetusDisplayClient implements ClientModInitializer{
 	public void onInitializeClient(){
 		PatchouliAPI.get().setConfigFlag(HexInterop.PATCHOULI_ANY_INTEROP_FLAG, true);
 		ImpDispScryingLensOverlays.addScryingLensStuff();
+		ImpDispPartialModels.init();
 
 		if(Mods.TRINKETS.isLoaded())
 			ImpDispTrinketsApiInterop.clientInit();

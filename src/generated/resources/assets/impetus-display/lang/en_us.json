@@ -22,5 +22,6 @@
   "impetus-display.pages.impeti": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack",
   "impetus-display.pages.impeti.title": "Impeti",
   "impetus-display.pages.relay": "Conjure an ethereal, but solid, block that sparkles with my pigment at the first position. Display links placed on this block will read from block at the second position. Costs about one Amethyst Shard.",
-  "impetus-display.pages.relay.title": "Display Relays"
+  "impetus-display.pages.relay.title": "Display Relays",
+  "item.impetus-display.lens_goggles": "Hexgineer's Goggles"
 }
