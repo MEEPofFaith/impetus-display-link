@@ -7,7 +7,6 @@ import java.util.function.UnaryOperator;
 import com.google.common.base.Supplier;
 import com.meepoffaith.impetusdisplay.ImpetusDisplay;
 import com.meepoffaith.impetusdisplay.init.ImpDispItems;
-import com.simibubi.create.Create;
 import com.simibubi.create.api.data.recipe.BaseRecipeProvider;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import com.tterrag.registrate.util.entry.ItemProviderEntry;
@@ -123,11 +122,11 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 		}
 
 		private ResourceLocation createSimpleLocation(String recipeType) {
-			return Create.asResource(recipeType + "/" + getRegistryName().getPath() + suffix);
+			return ImpetusDisplay.id(recipeType + "/" + getRegistryName().getPath() + suffix);
 		}
 
 		private ResourceLocation createLocation(String recipeType) {
-			return Create.asResource(recipeType + "/" + path + "/" + getRegistryName().getPath() + suffix);
+			return ImpetusDisplay.id(recipeType + "/" + path + "/" + getRegistryName().getPath() + suffix);
 		}
 
 		private ResourceLocation getRegistryName() {

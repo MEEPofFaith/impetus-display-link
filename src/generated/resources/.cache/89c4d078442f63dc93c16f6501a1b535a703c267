@@ -1,7 +1,7 @@
-// 1.20.1	2026-12-14T22:29:22.2487091	HexDisplay/Registrate Provider for impetus-display [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
+// 1.20.1	2026-12-14T23:26:25.7557461	HexDisplay/Registrate Provider for impetus-display [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
 038f5eb05e4dc279f656f6fb1ffba8e1c227fe6c assets\impetus-display\models\block\display_relay.json
 f8f52d706d0f7498802cb88b3a9d8c5e993234ec data\hexcasting\tags\blocks\cheap_to_break_block.json
-d1d272b09e6ea6c87799f889db91680cbb4648c4 assets\impetus-display\lang\en_ud.json
+235512189bb41475e1bf073d587bf86d19434dbd assets\impetus-display\lang\en_ud.json
 f833a139a1fb5c032d81d8c6c8c05d74fccf4023 assets\impetus-display\models\item\lens_goggles.json
-54fdcbf0dfb324655a90b355e21ea696553db9fb assets\impetus-display\lang\en_us.json
+b1d28af4d39a3683a52245f0d070843c7f8baed2 assets\impetus-display\lang\en_us.json
 42bb09f5ca5e68acbb23d0d9dae37fd76844d5b1 assets\impetus-display\blockstates\display_relay.json

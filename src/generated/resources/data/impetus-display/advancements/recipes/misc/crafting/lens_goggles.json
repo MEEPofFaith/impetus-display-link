@@ -15,7 +15,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "create:crafting//lens_goggles"
+        "recipe": "impetus-display:crafting//lens_goggles"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -28,7 +28,7 @@
   ],
   "rewards": {
     "recipes": [
-      "create:crafting//lens_goggles"
+      "impetus-display:crafting//lens_goggles"
     ]
   },
   "sends_telemetry_event": false

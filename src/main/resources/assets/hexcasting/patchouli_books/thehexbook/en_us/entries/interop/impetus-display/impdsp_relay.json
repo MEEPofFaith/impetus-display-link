@@ -3,7 +3,7 @@
   "category": "hexcasting:interop/impetus-display",
   "icon": "create:display_link",
   "advancement": "hexcasting:root",
-  "sortnum": 0,
+  "sortnum": 1,
   "pages": [
     {
       "type": "hexcasting:pattern",

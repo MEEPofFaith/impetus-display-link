@@ -32,11 +32,12 @@
             impeti: {
                 "title": "Impeti",
                 "": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack"
-            }
+            },
             relay: {
                 "title": "Display Relays",
-                "": "Conjure an ethereal, but solid, block that sparkles with my pigment at the first position. Display links placed on this block will read from block at the second position. Costs about one Amethyst Shard."
-            }
+                "": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$."
+            },
+            goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ instead of plain glass.$(br2)Display the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
         }
     },
     hexcasting: {
