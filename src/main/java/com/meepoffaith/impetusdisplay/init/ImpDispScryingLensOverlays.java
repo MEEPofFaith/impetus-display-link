@@ -1,10 +1,9 @@
 package com.meepoffaith.impetusdisplay.init;
 
-import at.petrak.hexcasting.api.casting.iota.Vec3Iota;
-
 import com.meepoffaith.impetusdisplay.blocks.BlockEntityDisplayRelay;
 import com.mojang.datafixers.util.Pair;
 
+import at.petrak.hexcasting.api.casting.iota.Vec3Iota;
 import at.petrak.hexcasting.api.client.ScryingLensOverlayRegistry;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.Items;

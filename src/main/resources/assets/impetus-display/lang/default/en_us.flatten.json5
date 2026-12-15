@@ -19,7 +19,8 @@
                 reversed: "Reversed",
                 none: "No Index",
                 iota: "%1$s: %2$s"
-            }
+            },
+            iotic_display: "Iota"
         },
         category: {
             display: {
