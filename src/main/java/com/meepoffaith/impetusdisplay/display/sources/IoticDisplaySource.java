@@ -6,6 +6,8 @@ import com.simibubi.create.content.redstone.displayLink.target.DisplayTargetStat
 
 import at.petrak.hexcasting.api.addldata.ADIotaHolder;
 import at.petrak.hexcasting.api.casting.iota.Iota;
+import gay.object.ioticblocks.IoticBlocks;
+import gay.object.ioticblocks.api.IoticBlocksAPI;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -13,11 +15,14 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 public class IoticDisplaySource extends SingleLineDisplaySource{
 	@Override
 	protected MutableComponent provideLine(DisplayLinkContext context, DisplayTargetStats stats){
-		BlockEntity sourceBE = context.getSourceBlockEntity();
-		if(!(sourceBE instanceof ADIotaHolder iotaHolder))
+		if(!(context.level() instanceof ServerLevel serverLevel))
 			return EMPTY_LINE;
 
-		Iota iota = iotaHolder.readIota((ServerLevel)context.level());
+		ADIotaHolder holder = IoticBlocksAPI.INSTANCE.findIotaHolder(serverLevel, context.getSourcePos());
+		if(holder == null)
+			return EMPTY_LINE;
+
+		Iota iota = holder.readIota(serverLevel);
 		return iota != null ? iota.display().copy() : EMPTY_LINE;
 	}
 
