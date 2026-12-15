@@ -23,29 +23,16 @@ object DisplayRW {
         registerCreateHolderProvider("display_board") { level, pos ->
             val tile = (level.getBlockEntity(pos) as? FlapDisplayBlockEntity)
                 ?: return@registerCreateHolderProvider null
+            val controller = tile.controller
 
             object : ADIotaHolder {
                 override fun readIotaTag(): CompoundTag? {
-                    if(!Mods.MOREIOTAS.isLoaded)
-                        return null
-
-                    val lines = tile.lines.map { line ->
-                        val text = line.sections[0].text
-                        if(text != null) StringIota.make(text.string) else NullIota()
-                    }
-                    return IotaType.serialize(ListIota(lines))
+                    val lines = getDisplayBoardText(controller) ?: return null
+                    return IotaType.serialize(lines)
                 }
 
                 override fun readIota(world: ServerLevel?): Iota? {
-                    if(!Mods.MOREIOTAS.isLoaded)
-                        return null
-
-                    val lines = tile.lines.map { line ->
-                        val text = line.sections[0].text
-                        if(text != null) StringIota.make(text.string) else NullIota()
-                    }
-
-                    return ListIota(lines)
+                    return getDisplayBoardText(controller)
                 }
 
                 override fun writeIota(iota: Iota?, simulate: Boolean): Boolean {
@@ -53,10 +40,13 @@ object DisplayRW {
 
                     if(!simulate){
                         for ((i, iota) in list.withIndex()){
-                            tile.applyTextManually(
-                                i,
-                                if(iota is NullIota) null else Component.Serializer.toJson(iota.display())
-                            )
+                            val line = if(iota is NullIota) null else
+                                Component.Serializer.toJson(
+                                    if(Mods.MOREIOTAS.isLoaded && iota is StringIota) Component.literal(iota.string)
+                                    else iota.display()
+                                )
+
+                            controller.applyTextManually(i, line)
                         }
                     }
 
@@ -70,4 +60,15 @@ object DisplayRW {
 
     private fun registerCreateHolderProvider(name: String, provider: IotaHolderProvider) =
         IoticBlocksAPI.INSTANCE.registerIotaHolderProvider(Create.asResource(name), provider)
+
+    private fun getDisplayBoardText(controller: FlapDisplayBlockEntity): ListIota? {
+        if(!Mods.MOREIOTAS.isLoaded)
+            return null
+
+        val lines = controller.lines.map { line ->
+            val text = line.sections[0].text
+            if(text != null) StringIota.make(text.string) else StringIota.make("")
+        }
+        return ListIota(lines)
+    }
 }
