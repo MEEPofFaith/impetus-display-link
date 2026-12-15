@@ -7,6 +7,7 @@ import java.util.function.BiConsumer;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.meepoffaith.impetusdisplay.foundation.data.recipe.ImpDispStandardRecipeGen;
 import com.simibubi.create.foundation.utility.FilesHelper;
 import com.tterrag.registrate.providers.ProviderType;
 
@@ -29,6 +30,8 @@ public class ImpetusDisplayData implements DataGeneratorEntrypoint{
 
 	public static void gatherData(FabricDataGenerator.Pack pack, ExistingFileHelper existingFileHelper){
 		addExtraRegistrateData();
+
+		pack.addProvider(ImpDispStandardRecipeGen::new);
 	}
 
 	private static void addExtraRegistrateData() {

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "hexcasting:lens"
+    },
+    "P": {
+      "tag": "c:gold_plates"
+    },
+    "S": {
+      "tag": "c:string"
+    }
+  },
+  "pattern": [
+    " S ",
+    "GPG"
+  ],
+  "result": {
+    "item": "impetus-display:lens_goggles"
+  },
+  "show_notification": true
+}
