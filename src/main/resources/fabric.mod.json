@@ -33,5 +33,9 @@
     "create": "${create_range}",
     "minecraft": "${minecraft_version}",
     "hexcasting": ">=${hexcasting_version}"
+  },
+  "suggests": {
+    "ioticblocks": ">=${ioticblocks_version}",
+    "moreiotas": ">=${moreiotas_version}"
   }
 }
