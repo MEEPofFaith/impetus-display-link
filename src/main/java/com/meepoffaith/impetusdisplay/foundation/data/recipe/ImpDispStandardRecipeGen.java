@@ -57,8 +57,10 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 			.viaShaped(b -> b.define('G', HexItems.SCRYING_LENS)
 					.define('P', CommonMetal.GOLD.plates)
 					.define('S', Tags.Items.STRING)
+					.define('L', HexItems.SLATE)
 					.pattern(" S ")
-					.pattern("GPG"));
+					.pattern("GPG")
+					.pattern("L L"));
 
 	public ImpDispStandardRecipeGen(FabricDataOutput output){
 		super(output, ImpetusDisplay.ID);

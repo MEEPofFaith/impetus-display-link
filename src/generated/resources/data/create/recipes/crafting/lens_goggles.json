@@ -5,6 +5,9 @@
     "G": {
       "item": "hexcasting:lens"
     },
+    "L": {
+      "item": "hexcasting:slate"
+    },
     "P": {
       "tag": "c:gold_plates"
     },
@@ -14,7 +17,8 @@
   },
   "pattern": [
     " S ",
-    "GPG"
+    "GPG",
+    "L L"
   ],
   "result": {
     "item": "impetus-display:lens_goggles"
