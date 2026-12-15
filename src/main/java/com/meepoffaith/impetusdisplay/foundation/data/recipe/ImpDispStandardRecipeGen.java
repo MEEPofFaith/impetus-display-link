@@ -66,9 +66,7 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 		super(output, ImpetusDisplay.ID);
 	}
 
-	// Absurd amount of copy/paste for one tiny thing. I have no idea what I atcually need.
 	class GeneratedRecipeBuilder {
-
 		private String path;
 		private String suffix;
 		private Supplier<? extends ItemLike> result;
