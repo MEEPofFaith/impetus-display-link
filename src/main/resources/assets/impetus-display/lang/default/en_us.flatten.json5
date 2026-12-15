@@ -37,7 +37,7 @@
                 "title": "Display Relays",
                 "": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$."
             },
-            goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ instead of plain glass.$(br2)Display the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
+            goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ framed in slate instead of plain glass.$(br2)Displays the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
         }
     },
     hexcasting: {

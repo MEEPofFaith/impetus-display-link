@@ -31,6 +31,7 @@ public class AllImpetiDisplaySources{
 	public static final RegistryEntry<ImpetusMsgDisplaySource> IMPETUS_MESSAGE = impeti("impetus_message", ImpetusMsgDisplaySource::new);
 	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = impeti("impetus_media", ImpetusMediaDisplaySource::new);
 
+	// TODO Find a better way to do this
 	public static final RegistryEntry<IoticDisplaySource> IOTIC_DISPLAY = REGISTRATE.displaySource("iotic_display", IoticDisplaySource::new)
 			.onRegisterAfter(Registries.BLOCK, source -> {
 				if(Mods.IOTICBLOCKS.isLoaded()){
