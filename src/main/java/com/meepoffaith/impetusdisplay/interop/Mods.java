@@ -16,7 +16,6 @@ import net.minecraft.world.level.block.Block;
 
 // https://github.com/Fabricators-of-Create/Create/blob/mc1.20.1/fabric/dev/src/main/java/com/simibubi/create/compat/Mods.java
 public enum Mods{
-	HEXCASTING,
 	MOREIOTAS,
 	IOTICBLOCKS,
 	HEXDEBUG,
