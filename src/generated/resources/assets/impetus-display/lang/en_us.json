@@ -18,6 +18,7 @@
   "impetus-display.display_source.impetus_stack.none": "No Index",
   "impetus-display.display_source.impetus_stack.reversed": "Reversed",
   "impetus-display.display_source.impetus_stack.standard": "Forwards",
+  "impetus-display.display_source.iotic_display": "Iota",
   "impetus-display.pages.impeti": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack",
   "impetus-display.pages.impeti.title": "Impeti",
   "impetus-display.pages.relay": "Conjure an ethereal, but solid, block that sparkles with my pigment at the first position. Display links placed on this block will read from block at the second position. Costs about one Amethyst Shard.",
