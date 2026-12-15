@@ -73,7 +73,7 @@ public class AllImpetiDisplaySources{
 
 	private static <T extends DisplaySource> RegistryEntry<T> impeti(String name, Supplier<T> supplier) {
 		return REGISTRATE.displaySource(name, supplier)
-			.associateBlockTag(Blocks.IMPETI)
+			.associateBlockTag(Blocks.IMPETI) // I swear if someone doesn't put their impetus in the impetus tag
 			.register();
 	}
 
