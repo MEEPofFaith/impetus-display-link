@@ -19,7 +19,9 @@ public enum Mods{
 	MOREIOTAS,
 	IOTICBLOCKS,
 	HEXDEBUG,
-	SLATEWORKS;
+	SLATEWORKS,
+
+	TRINKETS;
 
 	private final String id;
 	private final boolean loaded;
