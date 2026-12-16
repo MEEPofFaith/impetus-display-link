@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "scroggling:block/display_relay"
+    }
+  }
+}
