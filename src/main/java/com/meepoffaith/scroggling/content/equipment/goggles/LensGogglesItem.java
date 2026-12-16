@@ -1,4 +1,4 @@
-package com.meepoffaith.scroggling.content.equipment;
+package com.meepoffaith.scroggling.content.equipment.goggles;
 
 import com.google.common.collect.HashMultimap;
 import com.google.common.collect.Multimap;

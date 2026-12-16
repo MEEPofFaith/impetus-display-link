@@ -2,6 +2,7 @@
   "block.scroggling.display_relay": "Display Relay",
   "hexcasting.action.scroggling:conjure_relay": "Conjure Display Relay",
   "item.scroggling.lens_goggles": "Hexgineer's Goggles",
+  "item.scroggling.staff_wrench": "Hexgineer's Wrench",
   "scroggling.category.display": "HexDisplay",
   "scroggling.category.display.description": "Hex can now interact with Display Links.",
   "scroggling.display_source.impetus_media": "Stored Media",

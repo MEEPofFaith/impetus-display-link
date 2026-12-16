@@ -1,4 +1,4 @@
-package com.meepoffaith.scroggling.content.equipment;
+package com.meepoffaith.scroggling.content.equipment.goggles;
 
 import com.meepoffaith.scroggling.init.ScrogglingPartialModels;
 import com.mojang.blaze3d.vertex.PoseStack;

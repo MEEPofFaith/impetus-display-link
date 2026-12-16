@@ -7,10 +7,13 @@ import java.util.function.UnaryOperator;
 import com.google.common.base.Supplier;
 import com.meepoffaith.scroggling.Scroggling;
 import com.meepoffaith.scroggling.init.ScrogglingDispItems;
+import com.simibubi.create.AllItems;
 import com.simibubi.create.api.data.recipe.BaseRecipeProvider;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import com.tterrag.registrate.util.entry.ItemProviderEntry;
 
+import at.petrak.hexcasting.api.mod.HexTags.Items;
+import at.petrak.hexcasting.common.lib.HexBlocks;
 import at.petrak.hexcasting.common.lib.HexItems;
 import io.github.fabricators_of_create.porting_lib.tags.Tags;
 import net.createmod.catnip.platform.CatnipServices;
@@ -54,12 +57,20 @@ public class ScrogglingStandardRecipeGen extends BaseRecipeProvider{
 
 	GeneratedRecipe LENS_GOGGLES = create(ScrogglingDispItems.HEX_GOGGLES).unlockedBy(() -> HexItems.SCRYING_LENS)
 			.viaShaped(b -> b.define('G', HexItems.SCRYING_LENS)
-					.define('P', CommonMetal.GOLD.plates)
-					.define('S', Tags.Items.STRING)
-					.define('L', HexItems.SLATE)
-					.pattern(" S ")
-					.pattern("GPG")
-					.pattern("L L"));
+				.define('P', CommonMetal.GOLD.plates)
+				.define('S', Tags.Items.STRING)
+				.define('L', HexItems.SLATE)
+				.pattern(" S ")
+				.pattern("GPG")
+				.pattern("L L")),
+
+		WRENCH_STAFF = create(ScrogglingDispItems.STAFF_WRENCH).unlockedByTag(() -> Items.STAVES)
+			.viaShaped(b -> b.define('W', AllItems.WRENCH)
+				.define('C', HexItems.CHARGED_AMETHYST)
+				.define('S', HexBlocks.SLATE_BLOCK)
+				.pattern(" CW")
+				.pattern(" SC")
+				.pattern("S  "));
 
 	public ScrogglingStandardRecipeGen(FabricDataOutput output){
 		super(output, Scroggling.ID);

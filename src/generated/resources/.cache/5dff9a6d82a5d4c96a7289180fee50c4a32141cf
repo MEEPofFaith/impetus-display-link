@@ -1,7 +1,10 @@
-// 1.20.1	2026-12-15T17:28:39.5334902	Scroggling/Registrate Provider for scroggling [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
+// 1.20.1	2026-12-15T18:52:52.7921912	Scroggling/Registrate Provider for scroggling [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
 b8d9cb21bfb390684703e34660692a344295f844 data\hexcasting\tags\blocks\cheap_to_break_block.json
-b1c9c85188602c843674c914635fa7a8fbc1d9d3 assets\scroggling\lang\en_us.json
+67b3c8e0374b6478cd18d69c2dff3715ef6ec028 data\hexcasting\tags\items\staves.json
+faff882cbd69da4e775b5a4b933529c8a10773ff assets\scroggling\lang\en_us.json
+67b3c8e0374b6478cd18d69c2dff3715ef6ec028 data\c\tags\items\wrenches.json
 945afb5bf3ea42f01a4081af99620b4c0544805c assets\scroggling\models\item\lens_goggles.json
 f6176bad45983faaea1534ddbd9d01abc0c704e8 assets\scroggling\models\block\display_relay.json
 638dc170e44da1657e6972a8ca0a100c6abf98b1 assets\scroggling\blockstates\display_relay.json
-15a6ea986ed1a1ff8710c0c8d8eac81e28d715c9 assets\scroggling\lang\en_ud.json
+85d2c3f856998fcb3b5cf8e415098e0e66758daf assets\scroggling\models\item\staff_wrench.json
+f9b802c952ba07840aaaaf4b931f292302d796d6 assets\scroggling\lang\en_ud.json

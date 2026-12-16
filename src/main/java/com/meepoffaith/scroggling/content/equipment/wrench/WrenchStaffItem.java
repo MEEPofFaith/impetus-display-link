@@ -1,0 +1,55 @@
+package com.meepoffaith.scroggling.content.equipment.wrench;
+
+import at.petrak.hexcasting.common.lib.HexAttributes;
+import at.petrak.hexcasting.common.lib.HexSounds;
+import at.petrak.hexcasting.common.msgs.MsgClearSpiralPatternsS2C;
+import at.petrak.hexcasting.common.msgs.MsgOpenSpellGuiS2C;
+import at.petrak.hexcasting.xplat.IXplatAbstractions;
+
+import com.simibubi.create.content.equipment.wrench.WrenchItem;
+
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.stats.Stats;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+
+public class WrenchStaffItem extends WrenchItem{
+	public WrenchStaffItem(Properties properties){
+		super(properties);
+	}
+
+	// https://github.com/FallingColors/HexMod/blob/main/Common/src/main/java/at/petrak/hexcasting/common/items/ItemStaff.java#L28
+	@Override
+	public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
+		if (player.getAttributeValue(HexAttributes.FEEBLE_MIND) > 0){
+			return InteractionResultHolder.fail(player.getItemInHand(hand));
+		}
+		if (player.isShiftKeyDown()) {
+			if (world.isClientSide()) {
+				player.playSound(HexSounds.STAFF_RESET, 1f, 1f);
+			} else if (player instanceof ServerPlayer serverPlayer) {
+				IXplatAbstractions.INSTANCE.clearCastingData(serverPlayer);
+				var packet = new MsgClearSpiralPatternsS2C(player.getUUID());
+				IXplatAbstractions.INSTANCE.sendPacketToPlayer(serverPlayer, packet);
+				IXplatAbstractions.INSTANCE.sendPacketTracking(serverPlayer, packet);
+			}
+		}
+
+		if (!world.isClientSide() && player instanceof ServerPlayer serverPlayer) {
+			var vm = IXplatAbstractions.INSTANCE.getStaffcastVM(serverPlayer, hand);
+			var patterns = IXplatAbstractions.INSTANCE.getPatternsSavedInUi(serverPlayer);
+			var descs = vm.generateDescs();
+
+			IXplatAbstractions.INSTANCE.sendPacketToPlayer(serverPlayer,
+					new MsgOpenSpellGuiS2C(hand, patterns, descs.getFirst(), descs.getSecond(),
+							0)); // TODO: Fix!
+		}
+
+		player.awardStat(Stats.ITEM_USED.get(this));
+
+		return InteractionResultHolder.success(player.getItemInHand(hand));
+	}
+}
