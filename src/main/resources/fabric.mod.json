@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "impetus-display",
+  "id": "scroggling",
   "version": "${version}",
-  "name": "HexDisplay",
-  "description": "Makes display links able to read impeti.",
+  "name": "Scroggling",
+  "description": "HexCasting-Create Interop.",
   "authors": [
     "MEEPofFaith"
   ],
@@ -11,17 +11,17 @@
     "sources": "https://github.com/Fabricators-of-Create/create-fabric-addon-template"
   },
   "license": "CC0",
-  "icon": "assets/impetus-display/icon.png",
+  "icon": "assets/scroggling/icon.png",
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [
-      "com.meepoffaith.impetusdisplay.ImpetusDisplayData"
+      "com.meepoffaith.scroggling.ImpetusDisplayData"
     ],
     "main": [
-      "com.meepoffaith.impetusdisplay.ImpetusDisplay"
+      "com.meepoffaith.scroggling.ImpetusDisplay"
     ],
     "client": [
-      "com.meepoffaith.impetusdisplay.ImpetusDisplayClient"
+      "com.meepoffaith.scroggling.ImpetusDisplayClient"
     ]
   },
   "mixins": [

@@ -1,0 +1,15 @@
+{
+  "name": "scroggling.pages.impeti.title",
+  "category": "hexcasting:interop/scroggling",
+  "icon": "hexcasting:impetus/rightclick",
+  "advancement": "hexcasting:root",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "hexcasting.entry.impetus",
+      "item": "tag:hexcasting:impeti",
+      "text": "scroggling.pages.impeti"
+    }
+  ]
+}

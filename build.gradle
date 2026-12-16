@@ -127,7 +127,7 @@ loom {
 			name = "Minecraft Data"
 			vmArg("-Dfabric-api.datagen")
 			vmArg("-Dfabric-api.datagen.output-dir=${file("src/generated/resources")}")
-			vmArg("-Dfabric-api.datagen.modid=impetus-display")
+			vmArg("-Dfabric-api.datagen.modid=scroggling")
 			vmArg("-Dporting_lib.datagen.existing_resources=${file("src/main/resources")}")
 
 			environmentVariable("DATAGEN", "TRUE")

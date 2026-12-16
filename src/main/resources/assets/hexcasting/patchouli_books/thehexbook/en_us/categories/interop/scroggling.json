@@ -1,0 +1,6 @@
+{
+  "name": "scroggling.category.display",
+  "icon": "create:display_link",
+  "parent": "hexcasting:interop",
+  "description": "scroggling.category.display.description"
+}

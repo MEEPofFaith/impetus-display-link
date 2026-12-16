@@ -17,4 +17,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = "impetus-display"
+rootProject.name = "scroggling"
