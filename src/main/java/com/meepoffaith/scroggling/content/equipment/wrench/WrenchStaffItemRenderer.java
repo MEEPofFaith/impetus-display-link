@@ -3,11 +3,9 @@ package com.meepoffaith.scroggling.content.equipment.wrench;
 import com.meepoffaith.scroggling.Scroggling;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
-import com.simibubi.create.Create;
 import com.simibubi.create.foundation.blockEntity.behaviour.scrollValue.ScrollValueHandler;
 import com.simibubi.create.foundation.item.render.CustomRenderedItemModel;
 import com.simibubi.create.foundation.item.render.CustomRenderedItemModelRenderer;
-
 import com.simibubi.create.foundation.item.render.PartialItemModelRenderer;
 
 import dev.engine_room.flywheel.lib.model.baked.PartialModel;
@@ -33,7 +31,7 @@ public class WrenchStaffItemRenderer extends CustomRenderedItemModelRenderer{
 		ms.translate(0, -headOffset, 0);
 
 		float partial = AnimationTickHolder.getPartialTicks();
-		float yOffset = -1f/16f;
+		float yOffset = -1.25f/16f;
 		ms.translate(0, -yOffset, 0);
 		ms.mulPose(Axis.ZP.rotationDegrees(-(ScrollValueHandler.getScroll(partial) + StaffValueHandler.staffTick.getValue(partial))));
 		ms.translate(0, yOffset, 0);
