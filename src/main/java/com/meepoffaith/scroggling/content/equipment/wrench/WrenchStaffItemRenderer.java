@@ -29,13 +29,13 @@ public class WrenchStaffItemRenderer extends CustomRenderedItemModelRenderer{
 		float mag = 0.5f/16f;
 		double headOffset = mag * (Math.sin(st) + 1);
 		ms.translate(0, headOffset, 0);
-		renderer.renderGlowing(HEAD.get(), light);
+		renderer.render(HEAD.get(), 255);
 		ms.translate(0, -headOffset, 0);
 
 		float yOffset = -1f/16f;
 		ms.translate(0, -yOffset, 0);
 		ms.mulPose(Axis.ZP.rotationDegrees(ScrollValueHandler.getScroll(AnimationTickHolder.getPartialTicks())));
 		ms.translate(0, yOffset, 0);
-		renderer.render(COG.get(), light);
+		renderer.render(COG.get(), 255);
 	}
 }

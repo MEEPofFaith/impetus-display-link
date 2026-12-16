@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-15T18:52:52.7921912	Scroggling/Registrate Provider for scroggling [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
+// 1.20.1	2026-12-15T22:36:45.3887284	Scroggling/Registrate Provider for scroggling [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
 b8d9cb21bfb390684703e34660692a344295f844 data\hexcasting\tags\blocks\cheap_to_break_block.json
 67b3c8e0374b6478cd18d69c2dff3715ef6ec028 data\hexcasting\tags\items\staves.json
 faff882cbd69da4e775b5a4b933529c8a10773ff assets\scroggling\lang\en_us.json

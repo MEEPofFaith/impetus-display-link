@@ -50,6 +50,7 @@ public class WrenchStaffItem extends WrenchItem{
 
 		player.awardStat(Stats.ITEM_USED.get(this));
 
+		// TODO fix some interactions, like with the selection panel of some Create blocks
 		return InteractionResultHolder.success(player.getItemInHand(hand));
 	}
 }
