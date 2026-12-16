@@ -1,13 +1,14 @@
 package com.meepoffaith.scroggling.content.equipment.wrench;
 
+import org.jetbrains.annotations.NotNull;
+
+import com.simibubi.create.content.equipment.wrench.WrenchItem;
+
 import at.petrak.hexcasting.common.lib.HexAttributes;
 import at.petrak.hexcasting.common.lib.HexSounds;
 import at.petrak.hexcasting.common.msgs.MsgClearSpiralPatternsS2C;
 import at.petrak.hexcasting.common.msgs.MsgOpenSpellGuiS2C;
 import at.petrak.hexcasting.xplat.IXplatAbstractions;
-
-import com.simibubi.create.content.equipment.wrench.WrenchItem;
-
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
@@ -22,6 +23,7 @@ public class WrenchStaffItem extends WrenchItem{
 	}
 
 	// https://github.com/FallingColors/HexMod/blob/main/Common/src/main/java/at/petrak/hexcasting/common/items/ItemStaff.java#L28
+	@NotNull
 	@Override
 	public InteractionResultHolder<ItemStack> use(Level world, Player player, InteractionHand hand) {
 		if (player.getAttributeValue(HexAttributes.FEEBLE_MIND) > 0){

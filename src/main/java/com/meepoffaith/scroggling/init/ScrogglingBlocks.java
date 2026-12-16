@@ -11,7 +11,7 @@ import at.petrak.hexcasting.api.mod.HexTags.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 
-public class ScrogglingDispBlocks{
+public class ScrogglingBlocks{
 	private static final CreateRegistrate REGISTRATE = Scroggling.registrate();
 
 	private static boolean never(Object... args) {
@@ -23,9 +23,9 @@ public class ScrogglingDispBlocks{
 				.mapColor(MapColor.COLOR_MAGENTA)
 				.sound(SoundType.AMETHYST)
 				.noLootTable()
-				.isValidSpawn(ScrogglingDispBlocks::never)
+				.isValidSpawn(ScrogglingBlocks::never)
 				.instabreak()
-				.isSuffocating(ScrogglingDispBlocks::never)
+				.isSuffocating(ScrogglingBlocks::never)
 			)
 			.blockstate(simpleCubeAll("display_relay"))
 			.tag(Blocks.CHEAP_TO_BREAK_BLOCK)

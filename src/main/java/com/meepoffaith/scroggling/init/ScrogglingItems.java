@@ -12,7 +12,7 @@ import com.tterrag.registrate.util.entry.ItemEntry;
 
 import at.petrak.hexcasting.api.mod.HexTags.Items;
 
-public class ScrogglingDispItems{
+public class ScrogglingItems{
 	private static final CreateRegistrate REGISTRATE = Scroggling.registrate();
 
 	public static final ItemEntry<LensGogglesItem> HEX_GOGGLES = REGISTRATE.item("lens_goggles", LensGogglesItem::new)

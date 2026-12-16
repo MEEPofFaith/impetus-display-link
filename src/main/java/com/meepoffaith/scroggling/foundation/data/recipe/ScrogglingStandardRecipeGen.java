@@ -6,7 +6,7 @@ import java.util.function.UnaryOperator;
 
 import com.google.common.base.Supplier;
 import com.meepoffaith.scroggling.Scroggling;
-import com.meepoffaith.scroggling.init.ScrogglingDispItems;
+import com.meepoffaith.scroggling.init.ScrogglingItems;
 import com.simibubi.create.AllItems;
 import com.simibubi.create.api.data.recipe.BaseRecipeProvider;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
@@ -55,7 +55,7 @@ public class ScrogglingStandardRecipeGen extends BaseRecipeProvider{
 		return create(result::get);
 	}
 
-	GeneratedRecipe LENS_GOGGLES = create(ScrogglingDispItems.HEX_GOGGLES).unlockedBy(() -> HexItems.SCRYING_LENS)
+	GeneratedRecipe LENS_GOGGLES = create(ScrogglingItems.HEX_GOGGLES).unlockedBy(() -> HexItems.SCRYING_LENS)
 			.viaShaped(b -> b.define('G', HexItems.SCRYING_LENS)
 				.define('P', CommonMetal.GOLD.plates)
 				.define('S', Tags.Items.STRING)
@@ -64,7 +64,7 @@ public class ScrogglingStandardRecipeGen extends BaseRecipeProvider{
 				.pattern("GPG")
 				.pattern("L L")),
 
-		WRENCH_STAFF = create(ScrogglingDispItems.STAFF_WRENCH).unlockedByTag(() -> Items.STAVES)
+		WRENCH_STAFF = create(ScrogglingItems.STAFF_WRENCH).unlockedByTag(() -> Items.STAVES)
 			.viaShaped(b -> b.define('W', AllItems.WRENCH)
 				.define('C', HexItems.CHARGED_AMETHYST)
 				.define('S', HexBlocks.SLATE_BLOCK)

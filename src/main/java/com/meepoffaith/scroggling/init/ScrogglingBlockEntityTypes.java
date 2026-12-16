@@ -10,7 +10,7 @@ public class ScrogglingBlockEntityTypes{
 
 	public static final BlockEntityEntry<BlockEntityDisplayRelay> DISPLAY_RELAY = REGISTRATE
 			.blockEntity("display_relay", BlockEntityDisplayRelay::new)
-			.validBlocks(ScrogglingDispBlocks.DISPLAY_RELAY)
+			.validBlocks(ScrogglingBlocks.DISPLAY_RELAY)
 			.register();
 
 	public static void register(){}

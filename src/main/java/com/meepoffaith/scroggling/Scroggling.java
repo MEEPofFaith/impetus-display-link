@@ -5,8 +5,8 @@ import org.slf4j.LoggerFactory;
 
 import com.meepoffaith.scroggling.display.ScrogglingDisplaySources;
 import com.meepoffaith.scroggling.init.ScrogglingBlockEntityTypes;
-import com.meepoffaith.scroggling.init.ScrogglingDispBlocks;
-import com.meepoffaith.scroggling.init.ScrogglingDispItems;
+import com.meepoffaith.scroggling.init.ScrogglingBlocks;
+import com.meepoffaith.scroggling.init.ScrogglingItems;
 import com.meepoffaith.scroggling.init.ScrogglingPatterns;
 import com.meepoffaith.scroggling.interop.DisplayRW;
 import com.meepoffaith.scroggling.interop.ScrogglingTrinketsApiInterop;
@@ -36,8 +36,8 @@ public class Scroggling implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ScrogglingDispBlocks.register();
-		ScrogglingDispItems.register();
+		ScrogglingBlocks.register();
+		ScrogglingItems.register();
 		ScrogglingBlockEntityTypes.register();
 
 		ScrogglingDisplaySources.register();

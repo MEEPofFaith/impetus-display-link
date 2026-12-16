@@ -2,7 +2,7 @@ package com.meepoffaith.scroggling.interop;
 
 import java.util.Optional;
 
-import com.meepoffaith.scroggling.init.ScrogglingDispItems;
+import com.meepoffaith.scroggling.init.ScrogglingItems;
 import com.simibubi.create.compat.trinkets.GoggleTrinketRenderer;
 import com.simibubi.create.content.equipment.goggles.GogglesItem;
 
@@ -17,14 +17,14 @@ public class ScrogglingTrinketsApiInterop{
 			Optional<TrinketComponent> optional = TrinketsApi.getTrinketComponent(player);
 			if(optional.isPresent()){
 				TrinketComponent component = optional.get();
-				return component.isEquipped(ScrogglingDispItems.HEX_GOGGLES.get());
+				return component.isEquipped(ScrogglingItems.HEX_GOGGLES.get());
 			}
 			return false;
 		});
 	}
 
 	public static void clientInit(){
-		TrinketRendererRegistry.registerRenderer(ScrogglingDispItems.HEX_GOGGLES.get(), new LensTrinketRenderer());
-		TrinketRendererRegistry.registerRenderer(ScrogglingDispItems.HEX_GOGGLES.get(), new GoggleTrinketRenderer());
+		TrinketRendererRegistry.registerRenderer(ScrogglingItems.HEX_GOGGLES.get(), new LensTrinketRenderer());
+		TrinketRendererRegistry.registerRenderer(ScrogglingItems.HEX_GOGGLES.get(), new GoggleTrinketRenderer());
 	}
 }

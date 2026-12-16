@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.Block;
 
 public class ScrogglingScryingLensOverlays{
 	public static void addScryingLensStuff(){
-		ScryingLensOverlayRegistry.addDisplayer(ScrogglingDispBlocks.DISPLAY_RELAY.get(),
+		ScryingLensOverlayRegistry.addDisplayer(ScrogglingBlocks.DISPLAY_RELAY.get(),
 			(lines, state, pos, observer, world, direction) -> {
 				if(world.getBlockEntity(pos) instanceof BlockEntityDisplayRelay tile){
 					BlockPos target = tile.getTargetBlock();
