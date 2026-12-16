@@ -1,6 +1,6 @@
 package com.meepoffaith.scroggling.display.sources;
 
-import com.meepoffaith.scroggling.util.ImpetusDisplayLang;
+import com.meepoffaith.scroggling.util.ScrogglingLang;
 import com.simibubi.create.content.redstone.displayLink.DisplayLinkContext;
 import com.simibubi.create.content.redstone.displayLink.source.SingleLineDisplaySource;
 import com.simibubi.create.content.redstone.displayLink.target.DisplayTargetStats;
@@ -21,7 +21,7 @@ public class ImpetusMediaDisplaySource extends SingleLineDisplaySource{
 		if(!(sourceBE instanceof BlockEntityAbstractImpetus impetus))
 			return EMPTY_LINE;
 
-		return Component.literal(ImpetusDisplayLang.MEDIA_DECIMALS.format(impetus.getMedia() / getUnit(context)));
+		return Component.literal(ScrogglingLang.MEDIA_DECIMALS.format(impetus.getMedia() / getUnit(context)));
 	}
 
 	@Override
@@ -52,8 +52,8 @@ public class ImpetusMediaDisplaySource extends SingleLineDisplaySource{
 		super.initConfigurationWidgets(context, builder, isFirstLine);
 		if(!isFirstLine){
 			builder.addSelectionScrollInput(0, 75,
-					(si, l) -> si.forOptions(ImpetusDisplayLang.translatedOptions("display_source.impetus_media", "dust", "shards", "charged", "quenched", "quenched_block", "media"))
-							.titled(ImpetusDisplayLang.translate("display_source.impetus_media.display").component()),
+					(si, l) -> si.forOptions(ScrogglingLang.translatedOptions("display_source.impetus_media", "dust", "shards", "charged", "quenched", "quenched_block", "media"))
+							.titled(ScrogglingLang.translate("display_source.impetus_media.display").component()),
 					"MediaUnit");
 		}
 	}

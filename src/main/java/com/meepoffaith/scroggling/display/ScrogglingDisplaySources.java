@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
 
-import com.meepoffaith.scroggling.ImpetusDisplay;
+import com.meepoffaith.scroggling.Scroggling;
 import com.meepoffaith.scroggling.display.sources.ImpetusMediaDisplaySource;
 import com.meepoffaith.scroggling.display.sources.ImpetusMsgDisplaySource;
 import com.meepoffaith.scroggling.display.sources.ImpetusStackDisplaySource;
@@ -23,8 +23,8 @@ import net.minecraft.resources.ResourceLocation;
 
 
 // https://github.com/Fabricators-of-Create/Create/blob/mc1.20.1/fabric/dev/src/main/java/com/simibubi/create/AllDisplaySources.java
-public class AllImpetiDisplaySources{
-	private static final CreateRegistrate REGISTRATE = ImpetusDisplay.registrate();
+public class ScrogglingDisplaySources{
+	private static final CreateRegistrate REGISTRATE = Scroggling.registrate();
 
 	// Information type selection is in the oppose order of declaration
 	public static final RegistryEntry<ImpetusStackDisplaySource> IMPETUS_STACK = impeti("impetus_stack", ImpetusStackDisplaySource::new);
@@ -66,7 +66,7 @@ public class AllImpetiDisplaySources{
 						var type = BuiltInRegistries.BLOCK_ENTITY_TYPE.get(id);
 						DisplaySource.BY_BLOCK_ENTITY.add(type, source);
 					}else{
-						ImpetusDisplay.LOGGER.warn("Could not find block entity type {}. Outdated compat?", id);
+						Scroggling.LOGGER.warn("Could not find block entity type {}. Outdated compat?", id);
 					}
 				}
 			})

@@ -20,7 +20,7 @@ abstract class MixinDisplayLinkBlockEntity extends LinkWithBulbBlockEntity{
 	}
 
 	@ModifyReturnValue(method = "getSourcePosition", at = @At(value = "RETURN"))
-	private BlockPos impdisp$getSourcePosition(BlockPos original){
+	private BlockPos scroggling$getSourcePosition(BlockPos original){
 		if(level != null && level.isLoaded(original)){
 			BlockEntity block = level.getBlockEntity(original);
 			if(block instanceof BlockEntityDisplayRelay relay){

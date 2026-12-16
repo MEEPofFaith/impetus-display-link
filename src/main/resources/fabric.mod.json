@@ -15,13 +15,13 @@
   "environment": "*",
   "entrypoints": {
     "fabric-datagen": [
-      "com.meepoffaith.scroggling.ImpetusDisplayData"
+      "com.meepoffaith.scroggling.ScrogglingData"
     ],
     "main": [
-      "com.meepoffaith.scroggling.ImpetusDisplay"
+      "com.meepoffaith.scroggling.Scroggling"
     ],
     "client": [
-      "com.meepoffaith.scroggling.ImpetusDisplayClient"
+      "com.meepoffaith.scroggling.ScrogglingClient"
     ]
   },
   "mixins": [

@@ -1,6 +1,6 @@
 package com.meepoffaith.scroggling.content.equipment;
 
-import com.meepoffaith.scroggling.init.ImpDispPartialModels;
+import com.meepoffaith.scroggling.init.ScrogglingPartialModels;
 import com.mojang.blaze3d.vertex.PoseStack;
 
 import io.github.fabricators_of_create.porting_lib.models.TransformTypeDependentItemBakedModel;
@@ -18,7 +18,7 @@ public class LensGogglesModel extends ForwardingBakedModel implements TransformT
 	@Override
 	public BakedModel applyTransform(ItemDisplayContext itemDisplayContext, PoseStack poseStack, boolean b, DefaultTransform defaultTransform){
 		if (itemDisplayContext == ItemDisplayContext.HEAD){
-			BakedModel headGoggles = ImpDispPartialModels.LENS_GOGGLES.get();
+			BakedModel headGoggles = ScrogglingPartialModels.LENS_GOGGLES.get();
 			defaultTransform.apply(headGoggles);
 			return headGoggles;
 		}

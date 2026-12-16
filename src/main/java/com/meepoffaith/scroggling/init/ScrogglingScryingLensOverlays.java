@@ -9,9 +9,9 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 
-public class ImpDispScryingLensOverlays{
+public class ScrogglingScryingLensOverlays{
 	public static void addScryingLensStuff(){
-		ScryingLensOverlayRegistry.addDisplayer(ImpDispBlocks.DISPLAY_RELAY.get(),
+		ScryingLensOverlayRegistry.addDisplayer(ScrogglingDispBlocks.DISPLAY_RELAY.get(),
 			(lines, state, pos, observer, world, direction) -> {
 				if(world.getBlockEntity(pos) instanceof BlockEntityDisplayRelay tile){
 					BlockPos target = tile.getTargetBlock();

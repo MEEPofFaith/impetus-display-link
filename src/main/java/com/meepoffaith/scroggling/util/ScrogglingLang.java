@@ -4,7 +4,7 @@ import java.text.DecimalFormat;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.meepoffaith.scroggling.ImpetusDisplay;
+import com.meepoffaith.scroggling.Scroggling;
 
 import io.github.fabricators_of_create.porting_lib.fluids.FluidStack;
 import net.createmod.catnip.lang.Lang;
@@ -18,7 +18,7 @@ import net.minecraft.world.level.block.state.BlockState;
  * 1:1 copy of CreateLang.java
  * Uses this mod's ID instead of Create's ID.
  */
-public class ImpetusDisplayLang extends Lang{
+public class ScrogglingLang extends Lang{
 	public static final DecimalFormat MEDIA_DECIMALS = new DecimalFormat("###,###.##");
 
 	public static List<Component> translatedOptions(String prefix, String... keys) {
@@ -31,7 +31,7 @@ public class ImpetusDisplayLang extends Lang{
 	//
 
 	public static LangBuilder builder() {
-		return new LangBuilder(ImpetusDisplay.ID);
+		return new LangBuilder(Scroggling.ID);
 	}
 
 	public static LangBuilder blockName(BlockState state) {

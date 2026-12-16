@@ -5,7 +5,7 @@ import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.casting.iota.IotaType
 import at.petrak.hexcasting.api.casting.iota.ListIota
 import at.petrak.hexcasting.api.casting.iota.NullIota
-import com.meepoffaith.scroggling.ImpetusDisplay
+import com.meepoffaith.scroggling.Scroggling
 import com.simibubi.create.Create
 import com.simibubi.create.content.trains.display.FlapDisplayBlockEntity
 import gay.`object`.ioticblocks.api.IotaHolderProvider
@@ -17,7 +17,7 @@ import ram.talia.moreiotas.api.casting.iota.StringIota
 
 object DisplayRW {
     fun register(){
-        ImpetusDisplay.LOGGER.info("Making the Displays Iotic...")
+        Scroggling.LOGGER.info("Making the Displays Iotic...")
 
         // https://github.com/jackdavidson1/IoticBlocks/blob/main/common/src/main/kotlin/gay/object/ioticblocks/IoticBlocks.kt#L62
         registerCreateHolderProvider("display_board") { level, pos ->

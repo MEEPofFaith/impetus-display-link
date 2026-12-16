@@ -2,7 +2,7 @@ package com.meepoffaith.scroggling.init;
 
 import static com.simibubi.create.foundation.data.BlockStateGen.simpleCubeAll;
 
-import com.meepoffaith.scroggling.ImpetusDisplay;
+import com.meepoffaith.scroggling.Scroggling;
 import com.meepoffaith.scroggling.blocks.BlockDisplayRelay;
 import com.simibubi.create.foundation.data.CreateRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntry;
@@ -11,8 +11,8 @@ import at.petrak.hexcasting.api.mod.HexTags.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.material.MapColor;
 
-public class ImpDispBlocks{
-	private static final CreateRegistrate REGISTRATE = ImpetusDisplay.registrate();
+public class ScrogglingDispBlocks{
+	private static final CreateRegistrate REGISTRATE = Scroggling.registrate();
 
 	private static boolean never(Object... args) {
 		return false;
@@ -23,9 +23,9 @@ public class ImpDispBlocks{
 				.mapColor(MapColor.COLOR_MAGENTA)
 				.sound(SoundType.AMETHYST)
 				.noLootTable()
-				.isValidSpawn(ImpDispBlocks::never)
+				.isValidSpawn(ScrogglingDispBlocks::never)
 				.instabreak()
-				.isSuffocating(ImpDispBlocks::never)
+				.isSuffocating(ScrogglingDispBlocks::never)
 			)
 			.blockstate(simpleCubeAll("display_relay"))
 			.tag(Blocks.CHEAP_TO_BREAK_BLOCK)

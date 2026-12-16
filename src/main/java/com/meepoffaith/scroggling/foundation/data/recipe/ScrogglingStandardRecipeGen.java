@@ -5,8 +5,8 @@ import java.util.List;
 import java.util.function.UnaryOperator;
 
 import com.google.common.base.Supplier;
-import com.meepoffaith.scroggling.ImpetusDisplay;
-import com.meepoffaith.scroggling.init.ImpDispItems;
+import com.meepoffaith.scroggling.Scroggling;
+import com.meepoffaith.scroggling.init.ScrogglingDispItems;
 import com.simibubi.create.api.data.recipe.BaseRecipeProvider;
 import com.simibubi.create.foundation.data.recipe.CommonMetal;
 import com.tterrag.registrate.util.entry.ItemProviderEntry;
@@ -25,7 +25,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.ItemLike;
 
 // https://github.com/Fabricators-of-Create/Create/blob/mc1.20.1/fabric/dev/src/main/java/com/simibubi/create/foundation/data/recipe/java
-public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
+public class ScrogglingStandardRecipeGen extends BaseRecipeProvider{
 	final List<GeneratedRecipe> all = new ArrayList<>();
 
 	private Marker MATERIALS = enterFolder("materials");
@@ -52,7 +52,7 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 		return create(result::get);
 	}
 
-	GeneratedRecipe LENS_GOGGLES = create(ImpDispItems.HEX_GOGGLES).unlockedBy(() -> HexItems.SCRYING_LENS)
+	GeneratedRecipe LENS_GOGGLES = create(ScrogglingDispItems.HEX_GOGGLES).unlockedBy(() -> HexItems.SCRYING_LENS)
 			.viaShaped(b -> b.define('G', HexItems.SCRYING_LENS)
 					.define('P', CommonMetal.GOLD.plates)
 					.define('S', Tags.Items.STRING)
@@ -61,8 +61,8 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 					.pattern("GPG")
 					.pattern("L L"));
 
-	public ImpDispStandardRecipeGen(FabricDataOutput output){
-		super(output, ImpetusDisplay.ID);
+	public ScrogglingStandardRecipeGen(FabricDataOutput output){
+		super(output, Scroggling.ID);
 	}
 
 	class GeneratedRecipeBuilder {
@@ -122,11 +122,11 @@ public class ImpDispStandardRecipeGen extends BaseRecipeProvider{
 		}
 
 		private ResourceLocation createSimpleLocation(String recipeType) {
-			return ImpetusDisplay.id(recipeType + "/" + getRegistryName().getPath() + suffix);
+			return Scroggling.id(recipeType + "/" + getRegistryName().getPath() + suffix);
 		}
 
 		private ResourceLocation createLocation(String recipeType) {
-			return ImpetusDisplay.id(recipeType + "/" + path + "/" + getRegistryName().getPath() + suffix);
+			return Scroggling.id(recipeType + "/" + path + "/" + getRegistryName().getPath() + suffix);
 		}
 
 		private ResourceLocation getRegistryName() {

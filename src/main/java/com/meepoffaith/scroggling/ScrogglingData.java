@@ -7,7 +7,7 @@ import java.util.function.BiConsumer;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import com.meepoffaith.scroggling.foundation.data.recipe.ImpDispStandardRecipeGen;
+import com.meepoffaith.scroggling.foundation.data.recipe.ScrogglingStandardRecipeGen;
 import com.simibubi.create.foundation.utility.FilesHelper;
 import com.tterrag.registrate.providers.ProviderType;
 
@@ -16,7 +16,7 @@ import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
 // https://github.com/Fabricators-of-Create/Create/blob/mc1.20.1/fabric/dev/src/main/java/com/simibubi/create/infrastructure/data/CreateDatagen.java
-public class ImpetusDisplayData implements DataGeneratorEntrypoint{
+public class ScrogglingData implements DataGeneratorEntrypoint{
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator gen){
 		ExistingFileHelper helper = ExistingFileHelper.withResources(
@@ -24,18 +24,18 @@ public class ImpetusDisplayData implements DataGeneratorEntrypoint{
 			Paths.get(System.getProperty(ExistingFileHelper.EXISTING_RESOURCES))
 		);
 		FabricDataGenerator.Pack pack = gen.createPack();
-		ImpetusDisplay.registrate().setupDatagen(pack, helper);
+		Scroggling.registrate().setupDatagen(pack, helper);
 		gatherData(pack, helper);
 	}
 
 	public static void gatherData(FabricDataGenerator.Pack pack, ExistingFileHelper existingFileHelper){
 		addExtraRegistrateData();
 
-		pack.addProvider(ImpDispStandardRecipeGen::new);
+		pack.addProvider(ScrogglingStandardRecipeGen::new);
 	}
 
 	private static void addExtraRegistrateData() {
-		ImpetusDisplay.registrate().addDataGenerator(ProviderType.LANG, provider -> {
+		Scroggling.registrate().addDataGenerator(ProviderType.LANG, provider -> {
 			BiConsumer<String, String> langConsumer = provider::add;
 
 			provideDefaultLang("en_us", langConsumer);

@@ -3,7 +3,7 @@ package com.meepoffaith.scroggling.display.sources;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.meepoffaith.scroggling.util.ImpetusDisplayLang;
+import com.meepoffaith.scroggling.util.ScrogglingLang;
 import com.simibubi.create.api.behaviour.display.DisplaySource;
 import com.simibubi.create.content.redstone.displayLink.DisplayLinkContext;
 import com.simibubi.create.content.redstone.displayLink.target.DisplayTargetStats;
@@ -33,7 +33,7 @@ public class ImpetusStackDisplaySource extends DisplaySource{
 			if(indexType == 2){
 				out.add(iota.copy());
 			}else{
-				out.add(ImpetusDisplayLang.translate(
+				out.add(ScrogglingLang.translate(
 						"display_source.impetus_stack.iota",
 						indexType == 0 ? stack.size() - 1 - i : i, iota
 				).component());
@@ -47,8 +47,8 @@ public class ImpetusStackDisplaySource extends DisplaySource{
 	public void initConfigurationWidgets(DisplayLinkContext context, ModularGuiLineBuilder builder, boolean isFirstLine){
 		if(isFirstLine){
 			builder.addSelectionScrollInput(0, 75,
-					(si, l) -> si.forOptions(ImpetusDisplayLang.translatedOptions("display_source.impetus_stack", "standard", "reversed", "none"))
-							.titled(ImpetusDisplayLang.translate("display_source.impetus_stack.display").component()),
+					(si, l) -> si.forOptions(ScrogglingLang.translatedOptions("display_source.impetus_stack", "standard", "reversed", "none"))
+							.titled(ScrogglingLang.translate("display_source.impetus_stack.display").component()),
 					"IndexDisplay");
 		}
 	}

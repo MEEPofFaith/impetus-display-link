@@ -2,7 +2,7 @@ package com.meepoffaith.scroggling.content.equipment;
 
 import com.google.common.collect.HashMultimap;
 import com.google.common.collect.Multimap;
-import com.meepoffaith.scroggling.init.ImpDispItems;
+import com.meepoffaith.scroggling.init.ScrogglingDispItems;
 import com.simibubi.create.content.equipment.goggles.GogglesItem;
 
 import at.petrak.hexcasting.common.items.HexBaubleItem;
@@ -15,7 +15,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class LensGogglesItem extends GogglesItem implements HexBaubleItem{
 	static{
-		GogglesItem.addIsWearingPredicate(player -> ImpDispItems.HEX_GOGGLES.isIn(player.getItemBySlot(EquipmentSlot.HEAD)));
+		GogglesItem.addIsWearingPredicate(player -> ScrogglingDispItems.HEX_GOGGLES.isIn(player.getItemBySlot(EquipmentSlot.HEAD)));
 	}
 
 	public LensGogglesItem(Properties properties){
