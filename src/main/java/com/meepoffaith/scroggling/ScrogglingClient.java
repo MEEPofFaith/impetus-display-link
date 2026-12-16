@@ -1,5 +1,6 @@
 package com.meepoffaith.scroggling;
 
+import com.meepoffaith.scroggling.foundation.events.ScrogglingClientEvents;
 import com.meepoffaith.scroggling.init.ScrogglingPartialModels;
 import com.meepoffaith.scroggling.init.ScrogglingScryingLensOverlays;
 import com.meepoffaith.scroggling.interop.ScrogglingTrinketsApiInterop;
@@ -18,5 +19,7 @@ public class ScrogglingClient implements ClientModInitializer{
 
 		if(Mods.TRINKETS.isLoaded())
 			ScrogglingTrinketsApiInterop.clientInit();
+
+		ScrogglingClientEvents.register();
 	}
 }

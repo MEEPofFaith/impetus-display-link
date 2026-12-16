@@ -32,9 +32,10 @@ public class WrenchStaffItemRenderer extends CustomRenderedItemModelRenderer{
 		renderer.render(HEAD.get(), 255);
 		ms.translate(0, -headOffset, 0);
 
+		float partial = AnimationTickHolder.getPartialTicks();
 		float yOffset = -1f/16f;
 		ms.translate(0, -yOffset, 0);
-		ms.mulPose(Axis.ZP.rotationDegrees(ScrollValueHandler.getScroll(AnimationTickHolder.getPartialTicks())));
+		ms.mulPose(Axis.ZP.rotationDegrees(-(ScrollValueHandler.getScroll(partial) + StaffValueHandler.staffTick.getValue(partial))));
 		ms.translate(0, yOffset, 0);
 		renderer.render(COG.get(), 255);
 	}
