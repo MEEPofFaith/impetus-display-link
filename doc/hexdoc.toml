@@ -1,10 +1,11 @@
 modid = "scroggling"
 book = "hexcasting:thehexbook"
+default_lang = "en_us"
 
 resource_dirs = [  # top takes priority
     "resources",
-    "{$_project.src}/generated/resources",
     "{$_project.src}/main/resources",
+    "{$_project.src}/generated/resources",
     { modid="hexcasting" },
     { modid="minecraft" },
     { modid="hexdoc" },
