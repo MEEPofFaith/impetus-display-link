@@ -47,6 +47,10 @@ public class ScrogglingDisplaySources{
 					types.addAll(Mods.HEXDEBUG.rls("focus_holder", "splicing_table", "enlightened_splicing_table"));
 				}
 
+				if(Mods.SLATE_WORK.isLoaded()){
+					types.add(Mods.SLATE_WORK.rl("listening_impetus"));
+				}
+
 				for(ResourceLocation id : types){
 					Scroggling.LOGGER.info("Looking for block {}...", id);
 					if(BuiltInRegistries.BLOCK.containsKey(id)){
@@ -62,24 +66,6 @@ public class ScrogglingDisplaySources{
 					var direct = List.of(HexBlockEntities.AKASHIC_BOOKSHELF_TILE, HexBlockEntities.SLATE_TILE);
 					for(var tile : direct){
 						DisplaySource.BY_BLOCK_ENTITY.add(tile, source);
-					}
-				}else{
-					return;
-				}
-
-				ArrayList<ResourceLocation> types = new ArrayList<>();
-
-				if(Mods.SLATEWORKS.isLoaded()){
-					types.add(Mods.SLATEWORKS.rl("listening_impetus"));
-				}
-
-				for(ResourceLocation id : types){
-					Scroggling.LOGGER.info("Looking for block entity type {}...", id);
-					if(BuiltInRegistries.BLOCK_ENTITY_TYPE.containsKey(id)){
-						var type = BuiltInRegistries.BLOCK_ENTITY_TYPE.get(id);
-						DisplaySource.BY_BLOCK_ENTITY.add(type, source);
-					}else{
-						Scroggling.LOGGER.warn("Could not find block entity type {}. Outdated compat?", id);
 					}
 				}
 			})
