@@ -1,5 +1,5 @@
 {
-  "name": "item.scroggling.lens_goggles",
+  "name": "scroggling.pages.equipment.title",
   "category": "hexcasting:interop/scroggling",
   "icon": "scroggling:lens_goggles",
   "sortnum": 0,
@@ -8,7 +8,12 @@
     {
       "type": "patchouli:crafting",
       "recipe": "scroggling:crafting/lens_goggles",
-      "text": "scroggling.pages.goggles"
+      "text": "scroggling.pages.equipment.goggles"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "scroggling:crafting/staff_wrench",
+      "text": "scroggling.pages.equipment.wrench"
     }
   ]
 }

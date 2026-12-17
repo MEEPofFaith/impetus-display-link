@@ -24,8 +24,8 @@
         },
         category: {
             display: {
-                "": "HexDisplay",
-                "description": "Hex can now interact with Display Links."
+                "": "Scroggling",
+                "description": "Compatibility with Create."
             }
         },
         pages: {
@@ -37,7 +37,11 @@
                 "title": "Display Relays",
                 "": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$."
             },
-            goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ framed in slate instead of plain glass.$(br2)Displays the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
+            equipment: {
+                title: "Equipment",
+                goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ framed in slate instead of plain glass.$(br2)Displays the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
+                wrench: "A dual-purpose tool. Functions as both a wrench and a staff."
+            }
         }
     },
     hexcasting: {
