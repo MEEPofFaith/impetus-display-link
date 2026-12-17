@@ -15,7 +15,7 @@ import com.tterrag.registrate.util.entry.RegistryEntry;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 
-// Ah, yes, "borrowing" some code
+// The chain of 'borrowing' must continue
 // https://github.com/vercte/extended-wrenches/blob/1.20.1/create-6.0.0/src/main/java/net/vercte/extendedwrenches/mixin/ItemProviderEntryMixin.java
 @Mixin(ItemProviderEntry.class)
 abstract class MixinItemEntryProvider<T extends ItemLike> extends RegistryEntry<T>{
