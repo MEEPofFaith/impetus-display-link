@@ -4,6 +4,7 @@
   "package": "com.meepoffaith.scroggling.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
+    "MixinCasingBlock",
     "MixinDisplayLinkBlockEntity",
     "MixinItemEntryProvider"
   ],
