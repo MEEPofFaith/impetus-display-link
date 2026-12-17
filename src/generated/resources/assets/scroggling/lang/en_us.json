@@ -25,5 +25,6 @@
   "scroggling.pages.impeti": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack",
   "scroggling.pages.impeti.title": "Impeti",
   "scroggling.pages.relay": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$.",
-  "scroggling.pages.relay.title": "Display Relays"
+  "scroggling.pages.relay.title": "Display Relays",
+  "text.autoconfig.scroggling.option.common.iotic_blocks": "Blocks Considered Iotic"
 }

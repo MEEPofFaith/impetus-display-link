@@ -41,23 +41,13 @@ public class ScrogglingDisplaySources{
 					}
 				}
 
-				ArrayList<ResourceLocation> types = new ArrayList<>();
-
-				if(Mods.HEXDEBUG.isLoaded()){
-					types.addAll(Mods.HEXDEBUG.rls("focus_holder", "splicing_table", "enlightened_splicing_table"));
-				}
-
-				if(Mods.SLATE_WORK.isLoaded()){
-					types.add(Mods.SLATE_WORK.rl("listening_impetus"));
-				}
-
-				for(ResourceLocation id : types){
-					Scroggling.LOGGER.info("Looking for block {}...", id);
-					if(BuiltInRegistries.BLOCK.containsKey(id)){
-						var type = BuiltInRegistries.BLOCK.get(id);
+				for(String id : Scroggling.CONFIG.common.ioticBlocks()){
+					ResourceLocation loc = new ResourceLocation(id);
+					if(BuiltInRegistries.BLOCK.containsKey(loc)){
+						var type = BuiltInRegistries.BLOCK.get(loc);
 						DisplaySource.BY_BLOCK.add(type, source);
 					}else{
-						Scroggling.LOGGER.warn("Could not find block {}. Outdated compat?", id);
+						Scroggling.LOGGER.warn("Could not find block {}. Compat not installed?", loc);
 					}
 				}
 			})

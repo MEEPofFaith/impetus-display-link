@@ -44,5 +44,16 @@
         "action.scroggling:": {
             conjure_relay: "Conjure Display Relay"
         }
+    },
+    text: {
+        autoconfig: {
+            scroggling: {
+                option: {
+                    common: {
+                        iotic_blocks: "Blocks Considered Iotic"
+                    }
+                }
+            }
+        }
     }
 }

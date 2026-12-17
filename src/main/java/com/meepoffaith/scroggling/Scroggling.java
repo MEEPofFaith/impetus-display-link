@@ -26,6 +26,7 @@ public class Scroggling implements ModInitializer {
 	public static final String ID = "scroggling";
 	public static final String NAME = "Scroggling";
 	public static final Logger LOGGER = LoggerFactory.getLogger(NAME);
+	public static ScrogglingConfig CONFIG;
 
 	private static final CreateRegistrate REGISTRATE = CreateRegistrate.create(ID)
 			.defaultCreativeTab((ResourceKey<CreativeModeTab>) null)
@@ -36,6 +37,8 @@ public class Scroggling implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		CONFIG = ScrogglingConfig.setup();
+
 		ScrogglingBlocks.register();
 		ScrogglingItems.register();
 		ScrogglingBlockEntityTypes.register();

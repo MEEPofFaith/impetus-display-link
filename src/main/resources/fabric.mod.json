@@ -22,6 +22,9 @@
     ],
     "client": [
       "com.meepoffaith.scroggling.ScrogglingClient"
+    ],
+    "modmenu": [
+      "com.meepoffaith.scroggling.interop.ScrogglingModMenuInterop"
     ]
   },
   "mixins": [
