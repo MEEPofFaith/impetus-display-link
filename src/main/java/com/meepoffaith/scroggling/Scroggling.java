@@ -8,7 +8,7 @@ import com.meepoffaith.scroggling.init.ScrogglingBlockEntityTypes;
 import com.meepoffaith.scroggling.init.ScrogglingBlocks;
 import com.meepoffaith.scroggling.init.ScrogglingItems;
 import com.meepoffaith.scroggling.init.ScrogglingPatterns;
-import com.meepoffaith.scroggling.interop.DisplayRW;
+import com.meepoffaith.scroggling.interop.ScrogglingIoticBlocksInterop;
 import com.meepoffaith.scroggling.interop.Mods;
 import com.meepoffaith.scroggling.interop.ScrogglingTrinketsApiInterop;
 import com.simibubi.create.foundation.data.CreateRegistrate;
@@ -50,7 +50,7 @@ public class Scroggling implements ModInitializer {
 		ScrogglingPatterns.INSTANCE.init();
 
 		if(Mods.IOTICBLOCKS.isLoaded())
-			DisplayRW.INSTANCE.register();
+			ScrogglingIoticBlocksInterop.INSTANCE.register();
 
 		if(Mods.TRINKETS.isLoaded())
 			ScrogglingTrinketsApiInterop.init();
