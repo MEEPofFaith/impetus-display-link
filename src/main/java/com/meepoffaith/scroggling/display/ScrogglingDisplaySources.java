@@ -1,6 +1,5 @@
 package com.meepoffaith.scroggling.display;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;
 
@@ -31,7 +30,6 @@ public class ScrogglingDisplaySources{
 	public static final RegistryEntry<ImpetusMsgDisplaySource> IMPETUS_MESSAGE = impeti("impetus_message", ImpetusMsgDisplaySource::new);
 	public static final RegistryEntry<ImpetusMediaDisplaySource> IMPETUS_MEDIA = impeti("impetus_media", ImpetusMediaDisplaySource::new);
 
-	// TODO Find a better way to do this
 	public static final RegistryEntry<IoticDisplaySource> IOTIC_DISPLAY = REGISTRATE.displaySource("iotic_display", IoticDisplaySource::new)
 			.onRegisterAfter(Registries.BLOCK, source -> {
 				if(Mods.IOTICBLOCKS.isLoaded()){
@@ -41,7 +39,7 @@ public class ScrogglingDisplaySources{
 					}
 				}
 
-				for(String id : Scroggling.CONFIG.common.ioticBlocks()){
+				for(String id : Scroggling.CONFIG.common.ioticBlocks()){ // TODO PR a block tag into IoticBlocks
 					ResourceLocation loc = new ResourceLocation(id);
 					if(BuiltInRegistries.BLOCK.containsKey(loc)){
 						var type = BuiltInRegistries.BLOCK.get(loc);
