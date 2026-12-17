@@ -1,7 +1,7 @@
 {
   "name": "scroggling.pages.equipment.title",
   "category": "hexcasting:interop/scroggling",
-  "icon": "scroggling:lens_goggles",
+  "icon": "scroggling:staff_wrench",
   "sortnum": 0,
   "advancement": "hexcasting:root",
   "pages": [
