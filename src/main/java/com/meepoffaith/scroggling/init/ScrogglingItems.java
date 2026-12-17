@@ -15,6 +15,10 @@ import at.petrak.hexcasting.api.mod.HexTags.Items;
 public class ScrogglingItems{
 	private static final CreateRegistrate REGISTRATE = Scroggling.registrate();
 
+	static{
+		REGISTRATE.setCreativeTab(ScrogglingCreativeModeTabs.SCROGGLING_TAB.key());
+	}
+
 	public static final ItemEntry<LensGogglesItem> HEX_GOGGLES = REGISTRATE.item("lens_goggles", LensGogglesItem::new)
 		.properties(p -> p.stacksTo(1))
 		.onRegister(CreateRegistrate.itemModel(() -> LensGogglesModel::new))
@@ -23,7 +27,6 @@ public class ScrogglingItems{
 
 	public static final ItemEntry<WrenchStaffItem> STAFF_WRENCH = REGISTRATE.item("staff_wrench", WrenchStaffItem::new)
 		.properties(p -> p.stacksTo(1))
-		// TODO import the wrench from my Figura avatar
 		.transform(CreateRegistrate.customRenderedItem(() -> WrenchStaffItemRenderer::new))
 		.model(AssetLookup.itemModelWithPartials())
 		.tag(AllItemTags.WRENCH.tag)

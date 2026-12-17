@@ -3,6 +3,7 @@
   "hexcasting.action.scroggling:conjure_relay": "Conjure Display Relay",
   "item.scroggling.lens_goggles": "Hexgineer's Goggles",
   "item.scroggling.staff_wrench": "Hexgineer's Wrench",
+  "itemGroup.scroggling.scroggling": "Scroggling",
   "scroggling.category.display": "Scroggling",
   "scroggling.category.display.description": "Compatibility with Create.",
   "scroggling.display_source.impetus_media": "Stored Media",

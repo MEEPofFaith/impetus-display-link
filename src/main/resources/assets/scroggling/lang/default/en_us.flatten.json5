@@ -84,5 +84,6 @@
                 iotic_blocks: "Blocks Considered Iotic"
             }
         }
-    }
+    },
+    "itemGroup.scroggling.scroggling": "Scroggling"
 }

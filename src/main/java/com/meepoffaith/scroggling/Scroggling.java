@@ -1,5 +1,7 @@
 package com.meepoffaith.scroggling;
 
+import com.meepoffaith.scroggling.init.ScrogglingCreativeModeTabs;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -38,6 +40,8 @@ public class Scroggling implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		CONFIG = ScrogglingConfig.setup();
+
+		ScrogglingCreativeModeTabs.register();
 
 		ScrogglingBlocks.register();
 		ScrogglingItems.register();
