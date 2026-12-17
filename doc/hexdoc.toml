@@ -4,7 +4,7 @@ book = "hexcasting:thehexbook"
 resource_dirs = [  # top takes priority
     "resources",
     "{$_project.src}/main/resources",
-    { path="{$_project.src}/generated/resources", required=false },
+    "{$_project.src}/generated/resources",
     { modid="hexcasting" },
     { modid="minecraft" },
     { modid="hexdoc" },
