@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class BlockEntityDisplayRelay extends HexBlockEntity{
-	private BlockPos targetBlock;
+	private BlockPos targetBlock = BlockPos.ZERO;
 
 	public static final String TAG_TARGET = "tag_target";
 
