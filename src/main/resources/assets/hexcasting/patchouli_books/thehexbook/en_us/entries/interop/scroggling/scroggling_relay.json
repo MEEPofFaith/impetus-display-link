@@ -11,7 +11,11 @@
       "anchor": "scroggling:conjure_relay",
       "input": "vec, vec",
       "output": "",
-      "text": "scroggling.pages.relay"
+      "text": "scroggling.pages.relay.1"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "scroggling.pages.relay.2"
     }
   ]
 }

@@ -40,7 +40,8 @@
             },
             relay: {
                 title: "Display Relays",
-                "": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$."
+                "1": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$.",
+                "2": "If a display relay already exists there, then its target is changed and the cost become negligible."
             },
             equipment: {
                 title: "Equipment",

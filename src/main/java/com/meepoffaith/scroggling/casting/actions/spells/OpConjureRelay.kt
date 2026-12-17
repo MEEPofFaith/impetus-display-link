@@ -10,6 +10,8 @@ import at.petrak.hexcasting.api.casting.mishaps.MishapBadBlock
 import at.petrak.hexcasting.api.misc.MediaConstants
 import at.petrak.hexcasting.xplat.IXplatAbstractions
 import com.meepoffaith.scroggling.blocks.BlockDisplayRelay
+import com.meepoffaith.scroggling.blocks.BlockEntityDisplayRelay
+import com.meepoffaith.scroggling.init.ScrogglingBlockEntityTypes
 import com.meepoffaith.scroggling.init.ScrogglingBlocks
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
@@ -29,12 +31,13 @@ object OpConjureRelay : SpellAction {
         val placeContext = DirectionalPlaceContext(env.world, pos, Direction.DOWN, ItemStack.EMPTY, Direction.UP)
 
         val worldState = env.world.getBlockState(pos)
-        if (!worldState.canBeReplaced(placeContext))
+        val existingRelay = worldState.block is BlockDisplayRelay
+        if(!existingRelay && !worldState.canBeReplaced(placeContext))
             throw MishapBadBlock.of(pos, "replaceable")
 
         return SpellAction.Result(
             Spell(pos, target),
-            MediaConstants.SHARD_UNIT,
+            if(existingRelay) MediaConstants.DUST_UNIT / 100 else MediaConstants.SHARD_UNIT,
             listOf(ParticleSpray.cloud(Vec3.atCenterOf(pos), 1.0))
         )
     }
@@ -44,6 +47,12 @@ object OpConjureRelay : SpellAction {
         override fun cast(env: CastingEnvironment) {
             if (!env.canEditBlockAt(pos))
                 return
+
+            val existingRelay = env.world.getBlockEntity(pos, ScrogglingBlockEntityTypes.DISPLAY_RELAY.get())
+            if(existingRelay.isPresent){
+                existingRelay.get().targetBlock = target
+                return
+            }
 
             val placeContext = DirectionalPlaceContext(env.world, pos, Direction.DOWN, ItemStack.EMPTY, Direction.UP)
 
