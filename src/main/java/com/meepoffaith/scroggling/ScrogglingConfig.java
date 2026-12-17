@@ -11,7 +11,7 @@ import me.shedaniel.autoconfig.serializer.PartitioningSerializer;
 import net.minecraft.resources.ResourceLocation;
 
 @Config(name = Scroggling.ID)
-@Config.Gui.Background("hexcasting:textures/block/deco/slate_amethyst_tiles.png")
+@Config.Gui.Background("scroggling:textures/block/display_relay.png")
 public class ScrogglingConfig extends PartitioningSerializer.GlobalData {
 	@ConfigEntry.Category("common")
 	@ConfigEntry.Gui.TransitiveObject
