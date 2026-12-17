@@ -25,7 +25,7 @@
   "scroggling.pages.display_links.info": "Many Hex-related blocks can now be read by display links.",
   "scroggling.pages.display_links.iotic.text": "Blocks that can be read using $(l:patterns/readwrite_blocks#hexcasting:read/entity)Chronicler's Purification/$ can now be read by display links.$(br2)(If it can't, add to the list in config. I'll PR a proper block tag into IoticBlocks at some point.)",
   "scroggling.pages.display_links.iotic.title": "Iotic Blocks",
-  "scroggling.pages.display_links.title": "Display Links",
+  "scroggling.pages.display_links.title": "Display Link Sources",
   "scroggling.pages.display_modification.board.read": "Nixie tubes can be read using $(l:patterns/readwrite_blocks#hexcasting:read/entity)Chronicler's Purification/$. Returns a list of $(l:patterns/strings)strings/$.",
   "scroggling.pages.display_modification.board.read.title": "Reading Display Boards",
   "scroggling.pages.display_modification.board.write": "Display boards can be written to using $(l:patterns/readwrite_blocks#hexcasting:write/entity)Chronicler's Gambit/$. Will accept a list of iotas, corresponding to each row of the board.",

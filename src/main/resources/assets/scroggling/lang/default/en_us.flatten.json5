@@ -30,7 +30,7 @@
         },
         pages: {
             display_links: {
-                title: "Display Links",
+                title: "Display Link Sources",
                 info: "Many Hex-related blocks can now be read by display links.",
                 impeti: "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack",
                 iotic: {
