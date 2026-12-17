@@ -29,12 +29,17 @@
             }
         },
         pages: {
-            impeti: {
-                "title": "Impeti",
-                "": "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack"
+            display_links: {
+                title: "Display Links",
+                info: "Many Hex-related blocks can now be read by display links.",
+                impeti: "Display links can now read an impetus'$(li)Stored Media$(li)Display Message (Mishap / $(l:patterns/basics#hexcasting:print)$(action)Reveal/$)$(li)Current Stack",
+                iotic: {
+                    title: "Iotic Blocks",
+                    text: "Blocks that can be read using $(l:patterns/readwrite_blocks#hexcasting:read/entity)Chronicler's Purification/$ can now be read by display links.$(br2)(If it can't, add to the list in config. I'll PR a proper block tag into IoticBlocks at some point.)"
+                }
             },
             relay: {
-                "title": "Display Relays",
+                title: "Display Relays",
                 "": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$."
             },
             equipment: {

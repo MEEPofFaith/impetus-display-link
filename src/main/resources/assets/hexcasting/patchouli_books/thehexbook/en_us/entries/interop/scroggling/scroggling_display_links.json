@@ -1,0 +1,25 @@
+{
+  "name": "scroggling.pages.display_links.title",
+  "category": "hexcasting:interop/scroggling",
+  "icon": "create:display_link",
+  "advancement": "hexcasting:root",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "scroggling.pages.display_links.info"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "hexcasting.entry.impetus",
+      "item": "tag:hexcasting:impeti",
+      "text": "scroggling.pages.display_links.impeti"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "scroggling.pages.display_links.iotic.title",
+      "text": "scroggling.pages.display_links.iotic.text",
+      "flag": "mod:ioticblocks"
+    }
+  ]
+}

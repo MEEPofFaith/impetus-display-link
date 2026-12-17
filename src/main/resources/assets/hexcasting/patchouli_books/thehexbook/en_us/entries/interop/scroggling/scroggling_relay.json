@@ -1,7 +1,7 @@
 {
   "name": "scroggling.pages.relay.title",
   "category": "hexcasting:interop/scroggling",
-  "icon": "create:display_link",
+  "icon": "scroggling:display_relay",
   "advancement": "hexcasting:root",
   "sortnum": 1,
   "pages": [
