@@ -6,7 +6,8 @@
   "sortnum": 2,
   "pages": [
     {
-      "type": "patchouli:text",
+      "type": "patchouli:spotlight",
+      "item": "create:display_link",
       "text": "scroggling.pages.display_links.info"
     },
     {

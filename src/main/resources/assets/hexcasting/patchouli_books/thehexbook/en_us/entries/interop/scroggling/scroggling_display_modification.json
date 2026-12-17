@@ -1,0 +1,36 @@
+{
+  "name": "scroggling.pages.display_modification.title",
+  "category": "hexcasting:interop/scroggling",
+  "icon": "create:display_board",
+  "advancement": "hexcasting:root",
+  "flag": "mod:ioticblocks",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:nixie_tube",
+      "title": "scroggling.pages.display_modification.nixie.read.title",
+      "text": "scroggling.pages.display_modification.nixie.read",
+      "flag": "mod:moreiotas"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:nixie_tube",
+      "title": "scroggling.pages.display_modification.nixie.write.title",
+      "text": "scroggling.pages.display_modification.nixie.write"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:display_board",
+      "title": "scroggling.pages.display_modification.board.read.title",
+      "text": "scroggling.pages.display_modification.board.read",
+      "flag": "mod:moreiotas"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create:display_board",
+      "title": "scroggling.pages.display_modification.board.write.title",
+      "text": "scroggling.pages.display_modification.board.write"
+    }
+  ]
+}

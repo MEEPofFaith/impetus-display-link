@@ -44,8 +44,31 @@
             },
             equipment: {
                 title: "Equipment",
-                goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ framed in slate instead of plain glass.$(br2)Displays the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens."
+                goggles: "A pair of engineering goggles crafted using two $(l:items/lens)$(thing)scrying lenses/$ framed in slate instead of plain glass.$(br2)Displays the hover info of both the goggles and the $(l:items/lens)$(thing)scrying lenses/$, and grants the grid size increase of the lens.",
                 wrench: "A dual-purpose tool. Functions as both a wrench and a staff."
+            },
+            display_modification: {
+                title: "Modifying Displays",
+                nixie: {
+                    read: {
+                        title: "Reading Nixie Tubes",
+                        "": "Nixie tubes can be read using $(l:patterns/readwrite_blocks#hexcasting:read/entity)Chronicler's Purification/$. Returns a single $(l:patterns/strings)string/$."
+                    },
+                    write: {
+                        title: "Writing Nixie Tubes",
+                        "": "Nixie tubes can be written to using $(l:patterns/readwrite_blocks#hexcasting:write/entity)Chronicler's Gambit/$. Will accept any iota."
+                    }
+                },
+                board: {
+                    read: {
+                        title: "Reading Display Boards",
+                        "": "Nixie tubes can be read using $(l:patterns/readwrite_blocks#hexcasting:read/entity)Chronicler's Purification/$. Returns a list of $(l:patterns/strings)strings/$."
+                    },
+                    write: {
+                        title: "Writing Display Boards",
+                        "": "Display boards can be written to using $(l:patterns/readwrite_blocks#hexcasting:write/entity)Chronicler's Gambit/$. Will accept a list of iotas, corresponding to each row of the board."
+                    }
+                }
             }
         }
     },
