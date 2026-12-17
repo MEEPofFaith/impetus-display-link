@@ -6,7 +6,8 @@
   "mixins": [
     "MixinCasingBlock",
     "MixinDisplayLinkBlockEntity",
-    "MixinItemEntryProvider"
+    "MixinItemEntryProvider",
+    "MixinIWrenchable"
   ],
   "client": [
     "MixinGuiSpellcasting"
