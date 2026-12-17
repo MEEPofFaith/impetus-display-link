@@ -40,6 +40,22 @@ public class ScrogglingDisplaySources{
 						DisplaySource.BY_BLOCK.add(block, source);
 					}
 				}
+
+				ArrayList<ResourceLocation> types = new ArrayList<>();
+
+				if(Mods.HEXDEBUG.isLoaded()){
+					types.addAll(Mods.HEXDEBUG.rls("focus_holder", "splicing_table", "enlightened_splicing_table"));
+				}
+
+				for(ResourceLocation id : types){
+					Scroggling.LOGGER.info("Looking for block {}...", id);
+					if(BuiltInRegistries.BLOCK.containsKey(id)){
+						var type = BuiltInRegistries.BLOCK.get(id);
+						DisplaySource.BY_BLOCK.add(type, source);
+					}else{
+						Scroggling.LOGGER.warn("Could not find block {}. Outdated compat?", id);
+					}
+				}
 			})
 			.onRegisterAfter(Registries.BLOCK_ENTITY_TYPE, source -> {
 				if(Mods.IOTICBLOCKS.isLoaded()){
@@ -53,15 +69,12 @@ public class ScrogglingDisplaySources{
 
 				ArrayList<ResourceLocation> types = new ArrayList<>();
 
-				if(Mods.HEXDEBUG.isLoaded()){
-					types.addAll(Mods.HEXDEBUG.rls("focus_holder", "splicing_table"));
-				}
-
 				if(Mods.SLATEWORKS.isLoaded()){
 					types.add(Mods.SLATEWORKS.rl("listening_impetus"));
 				}
 
 				for(ResourceLocation id : types){
+					Scroggling.LOGGER.info("Looking for block entity type {}...", id);
 					if(BuiltInRegistries.BLOCK_ENTITY_TYPE.containsKey(id)){
 						var type = BuiltInRegistries.BLOCK_ENTITY_TYPE.get(id);
 						DisplaySource.BY_BLOCK_ENTITY.add(type, source);
