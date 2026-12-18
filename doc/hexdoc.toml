@@ -8,7 +8,6 @@ resource_dirs = [  # top takes priority
     { modid="hexcasting" },
     { modid="minecraft" },
     { modid="hexdoc" },
-    { modid="ioticblocks" },
     { modid="moreiotas" }
 ]
 export_dir = "src/hexdoc_scroggling/_export/generated"
