@@ -5,11 +5,11 @@ resource_dirs = [  # top takes priority
     "resources",
     "{$_project.src}/main/resources",
     "{$_project.src}/generated/resources",
+    { modid="ioticblocks" },
+    { modid="moreiotas" },
     { modid="hexcasting" },
     { modid="minecraft" },
-    { modid="hexdoc" },
-    { modid="ioticblocks" },
-    { modid="moreiotas" }
+    { modid="hexdoc" }
 ]
 export_dir = "src/hexdoc_scroggling/_export/generated"
 
@@ -18,9 +18,7 @@ icon = "{$_project.src}/main/resources/assets/scroggling/icon.png"
 include = [
     "scroggling",
     "hexcasting",
-    "hexdoc",
-    "ioticblocks",
-    "moreiotas"
+    "hexdoc"
 ]
 
 [template.args]
