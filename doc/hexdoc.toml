@@ -39,6 +39,7 @@ regex = "{^_pattern_regex}"
 "scroggling:staff_wrench/item" = { texture = "scroggling:textures/item/staff_wrench.png" }
 "scroggling:staff_wrench/cog" = { texture = "scroggling:textures/item/staff_wrench.png" }
 "scroggling:staff_wrench/head" = { texture = "scroggling:textures/item/staff_wrench.png" }
+"create:wrench" = { texture = "create:textures/item/wrench.png" }
 
 # source paths
 
