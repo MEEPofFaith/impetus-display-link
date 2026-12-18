@@ -9,6 +9,7 @@ _site/
 _checkout/
 __gradle_version__.py
 .hexdoc*/
+src/generated/resources/assets/scroggling/lang/en_ud.json
 
 # eclipse
 bin
