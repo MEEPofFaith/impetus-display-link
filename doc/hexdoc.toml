@@ -7,6 +7,7 @@ resource_dirs = [  # top takes priority
     "{$_project.src}/main/resources",
     "{$_project.src}/generated/resources",
     { modid="hexcasting" },
+    { modid="create" },
     { modid="minecraft" },
     { modid="hexdoc" },
 ]
@@ -16,6 +17,7 @@ export_dir = "src/hexdoc_scroggling/_export/generated"
 icon = "{$_project.src}/main/resources/assets/scroggling/icon.png"
 include = [
     "scroggling",
+    "create",
     "hexcasting",
     "hexdoc",
 ]
