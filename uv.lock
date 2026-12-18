@@ -7,6 +7,9 @@ resolution-markers = [
     "platform_python_implementation == 'PyPy'",
 ]
 
+[manifest]
+overrides = [{ name = "hexdoc-hexcasting", specifier = "==0.11.4.*" }]
+
 [[package]]
 name = "annotated-doc"
 version = "0.0.7"
@@ -618,6 +621,18 @@ wheels = [
 ]
 
 [[package]]
+name = "hexdoc-ioticblocks"
+version = "1.0.2.1.20.1.1.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "hexdoc-hexcasting" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9b/63/c374227c071dbdf13ca8c732dcf050ac147c95d9ef6cbd7c98ab5d18cc9d/hexdoc_ioticblocks-1.0.2.1.20.1.1.1.tar.gz", hash = "sha256:2d01dc83a7a9fc4059b1930b000af0bf2d02c40c2c81ee0bacf290f168961b3e", size = 8810, upload-time = "2026-09-05T18:15:34.283Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5d/bb/2975f1be1fa956892ffc1e403c30f85d1a79c8261c8c2d8d0dcacc73c903/hexdoc_ioticblocks-1.0.2.1.20.1.1.1-py3-none-any.whl", hash = "sha256:c01b4d9e3932f5e14e51d74e8cbee9c9f10ae5f48f29ae3ec6283f136d965801", size = 11260, upload-time = "2026-09-05T18:15:33.135Z" },
+]
+
+[[package]]
 name = "hexdoc-minecraft"
 version = "1.20.1.1.0.dev1"
 source = { registry = "https://pypi.org/simple" }
@@ -630,10 +645,24 @@ wheels = [
 ]
 
 [[package]]
+name = "hexdoc-moreiotas"
+version = "0.1.2.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "hexdoc-hexcasting" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9a/93/9fe83133d77d9a8f2e0c346a091b411d52e4d8d117999bd3da21aa8b6785/hexdoc_moreiotas-0.1.2.1.0.tar.gz", hash = "sha256:eb59dd2e0f8d1393cda196b40c7414c1da3867d2b8967be146dd79256753e102", size = 17032, upload-time = "2026-06-16T05:27:01.417Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/72/04/20ed4d7b5ec962049207199821661582b880a00cf563f797d6ba06a4167d/hexdoc_moreiotas-0.1.2.1.0-py3-none-any.whl", hash = "sha256:e590a39547c9dd62ea45eb087b268dba9daee627d60117c191d3929fbdd2fdb0", size = 21315, upload-time = "2026-06-16T05:27:00.205Z" },
+]
+
+[[package]]
 name = "hexdoc-scroggling"
 source = { editable = "." }
 dependencies = [
     { name = "hexdoc-hexcasting" },
+    { name = "hexdoc-ioticblocks" },
+    { name = "hexdoc-moreiotas" },
 ]
 
 [package.dev-dependencies]
@@ -642,7 +671,11 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "hexdoc-hexcasting", specifier = "~=0.11.4.1.0" }]
+requires-dist = [
+    { name = "hexdoc-hexcasting", specifier = "~=0.11.4.1.0" },
+    { name = "hexdoc-ioticblocks", specifier = ">=1.0.2.1.0" },
+    { name = "hexdoc-moreiotas", specifier = ">=0.1.2.1.0" },
+]
 
 [package.metadata.requires-dev]
 dev = [{ name = "ruff" }]
