@@ -1,6 +1,5 @@
 modid = "scroggling"
 book = "hexcasting:thehexbook"
-default_lang = "en_us"
 
 resource_dirs = [  # top takes priority
     "resources",
