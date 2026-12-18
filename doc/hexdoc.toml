@@ -19,6 +19,8 @@ include = [
     "scroggling",
     "hexcasting",
     "hexdoc",
+    "ioticblocks",
+    "moreiotas"
 ]
 
 [template.args]
