@@ -37,8 +37,8 @@ gradle-version-regex = { regex='^(.+?)(-.+)?$', repl='\1.{minecraft_version}\2' 
 [tool.hatch.metadata.hooks.gradle-properties]
 dependencies = [
     { package="hexdoc-hexcasting", op="~=", py-version="1.0", key="hexcasting_version" },
-    { package="hexdoc-ioticblocks", op=">=", py-version="1.0", key="ioticblocks" },
-    { package="hexdoc-moreiotas", op=">=", py-version="1.0", key="moreiotas" },
+    { package="hexdoc-ioticblocks", op=">=", py-version="1.0", key="ioticblocks_version" },
+    { package="hexdoc-moreiotas", op=">=", py-version="1.0", key="moreiotas_version" },
 ]
 
 # dev-only
