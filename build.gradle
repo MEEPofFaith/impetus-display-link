@@ -83,10 +83,12 @@ dependencies {
 
 	// Optional Addons
 	modCompileOnly("dev.emi:trinkets:$trinkets_version")
-	modImplementation("gay.object.ioticblocks:ioticblocks-fabric:$ioticblocks_version+$minecraft_version")
-	modImplementation("ram.talia.moreiotas:moreiotas-fabric-$minecraft_version:$moreiotas_version")
+	modCompileOnly("gay.object.ioticblocks:ioticblocks-fabric:$ioticblocks_version+$minecraft_version")
+	modCompileOnly("ram.talia.moreiotas:moreiotas-fabric-$minecraft_version:$moreiotas_version")
 	if(test_with_addons.toLowerCase(Locale.ROOT) == "true"){
 		modLocalRuntime("dev.emi:trinkets:$trinkets_version")
+		modLocalRuntime("gay.object.ioticblocks:ioticblocks-fabric:$ioticblocks_version+$minecraft_version")
+		modLocalRuntime("ram.talia.moreiotas:moreiotas-fabric-$minecraft_version:$moreiotas_version")
 		modLocalRuntime("gay.object.hexdebug:hexdebug-fabric:$hexdebug_version+$minecraft_version")
 	}
 
