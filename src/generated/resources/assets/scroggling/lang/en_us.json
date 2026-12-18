@@ -40,7 +40,7 @@
   "scroggling.pages.equipment.title": "Equipment",
   "scroggling.pages.equipment.wrench": "A dual-purpose tool. Functions as both a wrench and a staff.",
   "scroggling.pages.relay.1": "Conjure a block of amethyst framed in brass at the first position. Display links placed on this block will read from block at the second position. Costs about one $(l:items/amethyst)$(item)Amethyst Shard/$.",
-  "scroggling.pages.relay.2": "If a display relay already exists there, then its target is changed and the cost become negligible.",
+  "scroggling.pages.relay.2": "If there is already a display relay at that position, its target is updated and the cost is instead negligible.",
   "scroggling.pages.relay.title": "Display Relays",
   "text.autoconfig.scroggling.option.common.iotic_blocks": "Blocks Considered Iotic",
   "text.autoconfig.scroggling.title": "Scroggling Config"
